@@ -1,3 +1,13 @@
+## Prepared Render deployment and security correction - 4 November 2026
+
+This local proposal keeps UID **10001** non-root and changes the eight Java runtimes (plus the root Gateway alias) to primary GID **1000**, as documented for Render runtime secret files. The original identity could not read a harmless root:1000/0440 fixture; the corrected identities can, with unchanged application-JAR hashes and application-directory access.
+
+The optional public MySQL CA import uses the Render secret filename `mysql_ca.pem` (BuildKit ID `mysql_ca_pem`) and public build argument `MYSQL_CA_SHA256`, which must equal the approved PEM-file SHA-256. A missing or incorrect checksum fails when the CA file is present. The import adds to existing JRE trust roots, preserving Brevo HTTPS trust. `changeit` is the standard public-certificate truststore access password, not a database/API credential. Local fixture tests reject invalid checksums and preserve all existing roots; actual provider CA/hostname/TLS tests remain external gates. Without an optional CA file, local builds retain their existing behavior. No real provider certificate or key is included.
+
+The manual-only GitHub Actions security workflow additionally prepares all nine image builds, official OS/Java database refresh, explicit freshness checks and complete image scans. Stale data, vulnerabilities or scanner errors fail the job; no severity/unfixed filters or suppression are used. The two jobs are capped at 75 hosted runner-minutes total. No workflow has been dispatched, no images are published, and no deployment step exists. Quota/spend and dispatch require approval.
+
+This proposal has **13 modified paths**, still **866 source files**. `FILE_MANIFEST.csv` describes the proposal; the historical `SOURCE_CHANGES.csv` remains the initial root-snapshot review. The published commit is unchanged pending correction commit/push approval. The earlier report below is retained verbatim as dated evidence. Provider TLS, protected access, approved email, role/browser, load, backup restoration and rollback still require staging. Demo online payments stay disabled.
+
 # ShopEase final completion and launch handoff — 4 November 2026
 
 ## Decision

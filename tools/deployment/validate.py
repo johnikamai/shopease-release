@@ -100,7 +100,9 @@ def main():
         assert '-DskipTests' not in dockerfile and 'mvn -B' in dockerfile
         assert 'FROM ' + image_lock['javaRuntime'] in dockerfile
         assert 'ARG MODULE=' + module in dockerfile
-        assert 'USER 10001:10001' in dockerfile
+        assert 'USER 10001:1000' in dockerfile, 'Keep non-root UID 10001 and Render secret-file GID 1000'
+        assert '--mount=type=secret,id=mysql_ca_pem' in dockerfile and 'ARG MYSQL_CA_SHA256' in dockerfile
+        assert 'sha256sum -c -' in dockerfile and '-importcert' in dockerfile and 'lib/security/cacerts' in dockerfile, 'Authenticate the public CA and preserve existing public trust roots'
         assert 'ENTRYPOINT ["/app/start-java.sh"]' in dockerfile
     test_overlay = yaml.safe_load((ROOT / 'compose.migration-test.yaml').read_text(encoding='utf-8'))
     expected_ports = {'mysql': (33306, 3306), 'discovery-server': (9761, 10000),

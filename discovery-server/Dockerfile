@@ -28,6 +28,15 @@ COPY --from=build /tmp/app.jar /app/app.jar
 COPY deploy/config/ /app/config/
 COPY deploy/start-java.sh /app/start-java.sh
 RUN chmod 0555 /app/start-java.sh && chown -R shopease:shopease /app
-USER 10001:10001
+# Optional public provider CA, authenticated by its approved PEM-file SHA-256.
+ARG MYSQL_CA_SHA256
+RUN --mount=type=secret,id=mysql_ca_pem \
+    if [ -f /run/secrets/mysql_ca_pem ]; then \
+      test -n "$MYSQL_CA_SHA256" \
+      && echo "$MYSQL_CA_SHA256  /run/secrets/mysql_ca_pem" | sha256sum -c - \
+      && keytool -importcert -noprompt -trustcacerts -alias shopease-managed-mysql \
+         -file /run/secrets/mysql_ca_pem -keystore "$JAVA_HOME/lib/security/cacerts" -storepass changeit; \
+    fi
+USER 10001:1000
 EXPOSE 10000
 ENTRYPOINT ["/app/start-java.sh"]

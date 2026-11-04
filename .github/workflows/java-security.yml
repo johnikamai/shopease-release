@@ -5,6 +5,7 @@ permissions:
   contents: read
 jobs:
   audit:
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -34,3 +35,74 @@ jobs:
           path: |
             .local/security-audit.json
             .local/security-trees/*.json
+
+  containers:
+    name: Fresh nine-image security gate (no deployment)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TRIVY_IMAGE: aquasec/trivy@sha256:790fd66d1697395d8693d1acaa1ea702406a20f109b6fc7bac8db623eca6c06c
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build eight Java runtimes and isolated MySQL image
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .local/container-scan
+          for module in discovery-server api-gateway services/auth-service services/product-service services/order-service services/payment-service services/notification-service services/recommendation-service; do
+            name="$(basename "$module")"
+            docker build -f "$module/Dockerfile" -t "shopease-scan-$name:$GITHUB_SHA" .
+            printf '%s\t%s\n' "$name" "shopease-scan-$name:$GITHUB_SHA" >> .local/container-scan/images.tsv
+          done
+          docker build -f deploy/mysql/Dockerfile -t "shopease-scan-mysql:$GITHUB_SHA" .
+          printf 'mysql\tshopease-scan-mysql:%s\n' "$GITHUB_SHA" >> .local/container-scan/images.tsv
+      - name: Refresh official databases and require current metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker volume create shopease-ci-trivy
+          docker run --rm -v shopease-ci-trivy:/root/.cache/trivy "$TRIVY_IMAGE" image --download-db-only --timeout 5m --quiet
+          docker run --rm -v shopease-ci-trivy:/root/.cache/trivy "$TRIVY_IMAGE" image --download-java-db-only --timeout 5m --quiet
+          docker run --rm --network none --entrypoint /bin/cat -v shopease-ci-trivy:/cache:ro "$TRIVY_IMAGE" /cache/db/metadata.json > .local/container-scan/os-db.json
+          docker run --rm --network none --entrypoint /bin/cat -v shopease-ci-trivy:/cache:ro "$TRIVY_IMAGE" /cache/java-db/metadata.json > .local/container-scan/java-db.json
+          python - <<'PY'
+          import datetime,json,pathlib
+          now=datetime.datetime.now(datetime.timezone.utc)
+          for name in ['os-db.json','java-db.json']:
+              m=json.loads((pathlib.Path('.local/container-scan')/name).read_text())
+              assert datetime.datetime.fromisoformat(m['NextUpdate'].replace('Z','+00:00'))>now, 'Stale database: '+name
+          PY
+      - name: Scan all nine actual images; findings or scanner errors fail
+        shell: bash
+        run: |
+          set -euo pipefail
+          failed=0
+          while IFS=$'\t' read -r name image; do
+            docker image inspect "$image" --format '{{.Id}}' > ".local/container-scan/$name.image-id"
+            docker run --rm --network none --memory 1024m --cpus 2 -e GOMEMLIMIT=768MiB \
+              -v /var/run/docker.sock:/var/run/docker.sock:ro \
+              -v shopease-ci-trivy:/root/.cache/trivy \
+              --mount "type=bind,source=$PWD/.local/container-scan,target=/out" \
+              "$TRIVY_IMAGE" image --image-src docker --docker-host unix:///var/run/docker.sock \
+              --config '' --ignorefile '' --scanners vuln --skip-db-update --skip-java-db-update --offline-scan \
+              --format json --exit-code 1 --quiet --output "/out/$name.json" "$image" || failed=1
+          done < .local/container-scan/images.tsv
+          python - <<'PY'
+          import json,pathlib
+          root=pathlib.Path('.local/container-scan')
+          images=[line.split('\t') for line in (root/'images.tsv').read_text().splitlines()]
+          assert len(images)==9 and len({n for n,_ in images})==9
+          for name,_ in images:
+              r=json.loads((root/(name+'.json')).read_text())
+              assert r['Metadata']['ImageID']==(root/(name+'.image-id')).read_text().strip(), name
+              assert not [v for group in r.get('Results',[]) for v in group.get('Vulnerabilities',[])], name
+          PY
+          exit "$failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: container-security-${{ github.sha }}
+          path: .local/container-scan/
+          retention-days: 7
