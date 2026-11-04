@@ -1,0 +1,170 @@
+@token = REPLACE_WITH_SHORT_LIVED_LOCAL_TEST_TOKEN
+
+### Get all customers
+GET http://localhost:8080/api/customers
+Authorization: Bearer {{token}}
+
+### Create a customer
+POST http://localhost:8080/api/customers
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "name": "Example Customer",
+    "email": "customer@example.invalid",
+    "phone": "0000000000",
+    "shippingAddress": "Example address"
+}
+
+### Test duplicate email rejection
+POST http://localhost:8080/api/customers
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "name": "Example Customer",
+    "email": "customer@example.invalid",
+    "phone": "0000000000",
+    "shippingAddress": "Example address"
+}
+
+### Create a product
+POST http://localhost:8080/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "name": "Example Customer",
+    "description": "Smartphone",
+    "category": "Electronics",
+    "price": 20000,
+    "stockQuantity": 15
+}
+
+### Place an order
+POST http://localhost:8080/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "customerId": 1,
+    "items": [
+        { "productId": 1, "quantity": 1 }
+    ]
+}
+
+### Try ordering more than available stock
+POST http://localhost:8080/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "customerId": 1,
+    "items": [
+        { "productId": 1, "quantity": 999 }
+    ]
+}
+
+### Create inventory record for a product
+POST http://localhost:8080/api/inventory
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "product": { "id": 1 },
+    "quantityAvailable": 5,
+    "reorderLevel": 10
+}
+
+### Check low stock alerts
+GET http://localhost:8080/api/inventory/low-stock
+Authorization: Bearer {{token}}
+
+### Record a payment
+POST http://localhost:8080/api/payments
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "order": { "id": 1 },
+    "paymentMode": "UPI"
+}
+
+### Mark payment as paid
+PUT http://localhost:8080/api/payments/1/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "status": "PAID"
+}
+
+### Send a notification
+POST http://localhost:8080/api/notifications
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "customer": { "id": 1 },
+    "message": "Your order has been placed successfully!",
+    "type": "ORDER_CONFIRMATION"
+}
+
+### Get a customer's notifications
+GET http://localhost:8080/api/notifications/customer/1
+Authorization: Bearer {{token}}
+
+### Admin dashboard summary
+GET http://localhost:8080/api/admin/dashboard
+Authorization: Bearer {{token}}
+
+### Sales report by status
+GET http://localhost:8080/api/admin/sales-report
+Authorization: Bearer {{token}}
+
+### Register an admin user
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+    "username": "admin1",
+    "password": "adminPass123",
+    "role": "ADMIN"
+}
+
+### Login as admin1
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+    "username": "admin1",
+    "password": "adminPass123"
+}
+
+### Test: request with NO token at all (should fail with 401)
+GET http://localhost:8080/api/customers
+
+### Register a customer (not admin)
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+    "username": "customer1",
+    "password": "custPass123",
+    "role": "CUSTOMER"
+}
+
+@customerToken = REPLACE_WITH_SHORT_LIVED_LOCAL_TEST_TOKEN
+
+### Customer tries to create a product (should be BLOCKED)
+POST http://localhost:8080/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "name": "Example Customer",
+    "description": "This should not be allowed",
+    "category": "Test",
+    "price": 100,
+    "stockQuantity": 1
+}

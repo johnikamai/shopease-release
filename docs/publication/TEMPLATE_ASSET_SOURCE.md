@@ -1,0 +1,3 @@
+# Existing template artwork provenance
+
+The unused `frontend/src/assets/hero.png` is byte-identical to the official create-vite React template asset. It is interface artwork, not a product photograph. The template-specific CC0-1.0 dedication is documented in [create-vite LICENSE](https://raw.githubusercontent.com/vitejs/vite/main/packages/create-vite/LICENSE); this differs from the generator software's MIT license. [Exact source](https://raw.githubusercontent.com/vitejs/vite/main/packages/create-vite/template-react/src/assets/hero.png). SHA-256: `881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c`. Checked 3 November 2026. No source permission was inferred from public accessibility.

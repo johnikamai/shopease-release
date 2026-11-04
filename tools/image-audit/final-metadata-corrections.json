@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "id": 1154,
+      "name": "New DELL XPS 13 9300 Laptop",
+      "category": "Electronics",
+      "brand": "Dell",
+      "beforeSpecifications": "Dimensions: 13.76x29cm | Warranty: 2 year warranty | Brand: Dell",
+      "specifications": "Model: Dell XPS 13 9300 | Width: 295.65 mm | Depth: 198.68 mm | Display: 13.4-inch | CPU/RAM/storage: seller configuration not verified | Seller warranty: not verified",
+      "source": "https://www.dell.com/support/manuals/en-us/xps-13-9300-laptop/xps-13-9300-setup-and-specifications/dimensions-and-weight?guid=guid-a2ec334b-aeb0-402e-a579-9d896d8c2df0&lang=en-us"
+    },
+    {
+      "id": 1196,
+      "name": "iPhone X",
+      "category": "Electronics",
+      "brand": "Apple",
+      "beforeSpecifications": "Dimensions: 21.88x24.19cm | Warranty: 3 months warranty | Brand: Apple",
+      "specifications": "Height: 143.6 mm | Width: 70.9 mm | Depth: 7.7 mm | Display: 5.8-inch OLED | Chip: Apple A11 Bionic | Seller warranty: not verified",
+      "source": "https://support.apple.com/en-kw/111864"
+    },
+    {
+      "id": 1203,
+      "name": "Samsung Galaxy S7",
+      "category": "Electronics",
+      "brand": "Samsung",
+      "beforeSpecifications": "Dimensions: 13.55x24.24cm | Warranty: 3 months warranty | Brand: Samsung",
+      "specifications": "Height: 142.4 mm | Width: 69.6 mm | Depth: 7.9 mm | Display: 5.1-inch Super AMOLED | Storage variant: not verified | Seller warranty: not verified",
+      "source": "https://news.samsung.com/us/samsung-introduces-galaxy-s7-galaxy-s7-edge-center-new-mobile-world/"
+    },
+    {
+      "id": 1204,
+      "name": "Samsung Galaxy S8",
+      "category": "Electronics",
+      "brand": "Samsung",
+      "beforeSpecifications": "Dimensions: 23.05x26.88cm | Warranty: 2 year warranty | Brand: Samsung",
+      "specifications": "Height: 148.9 mm | Width: 68.1 mm | Depth: 8.0 mm | Display: 5.8-inch Super AMOLED | Battery: 3000 mAh | Seller warranty: not verified",
+      "source": "https://news.samsung.com/in/smartphones-without-limits-samsung-galaxy-s8-and-galaxy-s8-launched-in-india"
+    },
+    {
+      "id": 1039,
+      "name": "Samsung Galaxy S24",
+      "brand": "Samsung",
+      "category": "Mobiles",
+      "beforeSpecifications": "Display: 6.2\" AMOLED 120Hz | Camera: 50MP+12MP+10MP | Battery: 4000mAh 25W | Chipset: Exynos 2400 | RAM/Storage: 8GB/256GB",
+      "specifications": "Display: 6.2\" AMOLED 120Hz | Camera: 50MP+12MP+10MP | Battery: 4000mAh 25W | Chipset: Exynos 2400 | RAM/Storage: 8GB/256GB",
+      "beforeDescription": "6.2\" Dynamic AMOLED 120Hz, 50MP triple camera, Galaxy AI and 8 years of updates.",
+      "description": "6.2\" Dynamic AMOLED 120Hz, 50MP triple camera, Galaxy AI and seven generations of OS upgrades and seven years of security updates from launch.",
+      "source": "https://news.samsung.com/sg/enter-the-new-era-of-mobile-ai-with-samsung-galaxy-s24-series"
+    },
+    {
+      "id": 1173,
+      "name": "Apple AirPods Max Silver",
+      "brand": "Apple",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 24.88x14.9cm | Warranty: No warranty | Brand: Apple",
+      "specifications": "Color: Silver | Height: 187.3 mm | Width: 168.6 mm | Depth: 83.4 mm | Active Noise Cancellation | Seller warranty: not verified",
+      "source": "https://www.apple.com/by/airpods-max/specs/",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    },
+    {
+      "id": 1214,
+      "name": "iPad Mini 2021 Starlight",
+      "brand": "Apple",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 17.03x5.34cm | Warranty: 2 year warranty | Brand: Apple",
+      "specifications": "Model: iPad mini (6th generation, 2021) | Color: Starlight | Height: 195.4 mm | Width: 134.8 mm | Depth: 6.3 mm | Chip: Apple A15 Bionic | Seller warranty: not verified",
+      "source": "https://support.apple.com/en-us/111886",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    },
+    {
+      "id": 1200,
+      "name": "Realme C35",
+      "brand": "Realme",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 25.28x8.14cm | Warranty: 3 year warranty | Brand: Realme",
+      "specifications": "Length: 164.4 mm | Width: 75.6 mm | Depth: 8.1 mm | Battery: 5000 mAh typical | Seller warranty: not verified",
+      "source": "https://www.realme.com/mea-en/realme-c35/specs",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    },
+    {
+      "id": 1201,
+      "name": "Realme X",
+      "brand": "Realme",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 25.59x21.42cm | Warranty: 1 month warranty | Brand: Realme",
+      "specifications": "Length: 161.2 mm | Width: 76 mm | Depth: 8.6 mm thinnest, 9.4 mm thickest | Display: 6.53-inch AMOLED | Seller warranty: not verified",
+      "source": "https://www.realme.com/in/realme-x/specs",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    },
+    {
+      "id": 1205,
+      "name": "Samsung Galaxy S10",
+      "brand": "Samsung",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 27.41x15.26cm | Warranty: No warranty | Brand: Samsung",
+      "specifications": "Height: 149.9 mm | Width: 70.4 mm | Depth: 7.8 mm | Model: Galaxy S10 (not S10+ or S10 5G) | Seller warranty: not verified",
+      "source": "https://www.samsung.com/hk_en/support/mobile-devices/key-differences-between-the-galaxy-s10-phones/",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    },
+    {
+      "id": 1150,
+      "name": "Apple MacBook Pro 14 Inch Space Grey",
+      "brand": "Apple",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 20.03x9.54cm | Warranty: 3 year warranty | Brand: Apple",
+      "specifications": "Model: MacBook Pro 14-inch (2021) | Chip family: Apple M1 Pro | Color: Space Grey | Height: 15.5 mm | Width: 312.6 mm | Depth: 221.2 mm | RAM/storage: seller configuration not verified | Seller warranty: not verified",
+      "source": "https://support.apple.com/en-us/111902",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    },
+    {
+      "id": 1202,
+      "name": "Realme XT",
+      "brand": "Realme",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 24.98x26.73cm | Warranty: 3 year warranty | Brand: Realme",
+      "specifications": "Approx length: 158.7 mm | Approx width: 75.2 mm | Approx depth: 8.6 mm | Display: 6.4-inch Super AMOLED | Chip: Snapdragon 712 | Seller warranty: not verified",
+      "source": "https://www.realme.com/id/realme-xt/specs",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    },
+    {
+      "id": 1153,
+      "name": "Lenovo Yoga 920",
+      "brand": "Lenovo",
+      "category": "Electronics",
+      "beforeSpecifications": "Dimensions: 20.84x22.68cm | Warranty: 6 months warranty | Brand: Lenovo",
+      "specifications": "Model: Lenovo Yoga 920-13IKB | Width: 323 mm | Depth: 223.5 mm | Height: 13.95 mm | Display: 13.9-inch | CPU/RAM/storage: seller configuration not verified | Seller warranty: not verified",
+      "source": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Laptops/Yoga_920_13IKB/Yoga_920_13IKB_Spec.PDF",
+      "visibilityDecision": "remain-hidden: exact approved photograph not available"
+    }
+  ]
+}

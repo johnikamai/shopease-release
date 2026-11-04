@@ -1,0 +1,27 @@
+# Test-only loopback mappings for the guarded native acceptance clients.
+# Use a NEW project name and GATEWAY_BIND_PORT=9080; never use in Render.
+services:
+  mysql:
+    ports:
+    - 127.0.0.1:33306:3306
+  discovery-server:
+    ports:
+    - 127.0.0.1:9761:10000
+  auth-service:
+    ports:
+    - 127.0.0.1:9081:10000
+  product-service:
+    ports:
+    - 127.0.0.1:9082:10000
+  order-service:
+    ports:
+    - 127.0.0.1:9083:10000
+  payment-service:
+    ports:
+    - 127.0.0.1:9084:10000
+  notification-service:
+    ports:
+    - 127.0.0.1:9085:10000
+  recommendation-service:
+    ports:
+    - 127.0.0.1:9086:10000

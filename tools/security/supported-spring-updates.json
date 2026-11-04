@@ -1,0 +1,3981 @@
+{
+  "baseline": "Boot 3.5.16 / Cloud 2025.0.3",
+  "candidate": "Boot 4.1.2 / Cloud 2025.1.4",
+  "source": "resolved trees for all ten modules; includes test scope",
+  "changes": [
+    {
+      "artifact": "ch.qos.logback:logback-classic",
+      "before": {
+        "1.5.34": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.5.38": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "ch.qos.logback:logback-core",
+      "before": {
+        "1.5.34": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.5.38": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "com.fasterxml.jackson.core:jackson-core",
+      "before": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "com.fasterxml.jackson.core:jackson-databind",
+      "before": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8",
+      "before": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+      "before": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "com.fasterxml.jackson.module:jackson-module-parameter-names",
+      "before": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.21.7": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "com.fasterxml:classmate",
+      "before": {
+        "1.7.3": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.7.3": [
+          "api-gateway",
+          "auth-service",
+          "backend"
+        ]
+      }
+    },
+    {
+      "artifact": "com.h2database:h2",
+      "before": {
+        "2.3.232": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "2.4.240": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "com.jayway.jsonpath:json-path",
+      "before": {
+        "2.9.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.10.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "com.vaadin.external.google:android-json",
+      "before": {
+        "0.0.20131108.vaadin1": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "0.0.20131108.vaadin1": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "com.zaxxer:HikariCP",
+      "before": {
+        "6.3.3": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "commons-codec:commons-codec",
+      "before": {
+        "1.18.0": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "1.21.0": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "commons-logging:commons-logging",
+      "before": {},
+      "after": {
+        "1.3.6": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "io.micrometer:micrometer-commons",
+      "before": {
+        "1.15.12": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.17.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "io.micrometer:micrometer-core",
+      "before": {
+        "1.15.12": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.17.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "io.micrometer:micrometer-jakarta9",
+      "before": {
+        "1.15.12": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.17.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "io.micrometer:micrometer-observation",
+      "before": {
+        "1.15.12": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.17.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-buffer",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "io.netty:netty-codec-base",
+      "before": {},
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-classes-quic",
+      "before": {},
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-compression",
+      "before": {},
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-dns",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-http",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-http2",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-http3",
+      "before": {},
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-native-quic",
+      "before": {},
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-codec-socks",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-common",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-handler",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-handler-proxy",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-resolver",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-resolver-dns",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-resolver-dns-classes-macos",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-resolver-dns-native-macos",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-transport",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-transport-classes-epoll",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-transport-native-epoll",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.netty:netty-transport-native-unix-common",
+      "before": {
+        "4.1.139.Final": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.2.19.Final": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.projectreactor.addons:reactor-extra",
+      "before": {
+        "3.5.5": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "3.6.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "io.projectreactor.netty:reactor-netty-core",
+      "before": {
+        "1.2.18": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "1.3.8": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.projectreactor.netty:reactor-netty-http",
+      "before": {
+        "1.2.18": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "1.3.8": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "io.projectreactor:reactor-core",
+      "before": {
+        "3.7.19": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "3.8.8": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "io.smallrye:jandex",
+      "before": {
+        "3.2.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "jakarta.annotation:jakarta.annotation-api",
+      "before": {
+        "2.1.1": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "3.0.0": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "jakarta.persistence:jakarta.persistence-api",
+      "before": {
+        "3.1.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "3.2.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "jakarta.validation:jakarta.validation-api",
+      "before": {
+        "3.0.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "3.1.1": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "jakarta.ws.rs:jakarta.ws.rs-api",
+      "before": {
+        "3.1.0": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "4.0.0": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "net.bytebuddy:byte-buddy",
+      "before": {
+        "1.18.11": [
+          "auth-service",
+          "backend",
+          "order-service",
+          "recommendation-service",
+          "service-common"
+        ],
+        "1.17.8": [
+          "notification-service",
+          "payment-service",
+          "product-service"
+        ]
+      },
+      "after": {
+        "1.18.15": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "net.bytebuddy:byte-buddy-agent",
+      "before": {
+        "1.18.11": [
+          "auth-service",
+          "backend",
+          "order-service",
+          "recommendation-service",
+          "service-common"
+        ],
+        "1.17.8": [
+          "notification-service",
+          "payment-service",
+          "product-service"
+        ]
+      },
+      "after": {
+        "1.18.15": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "net.minidev:accessors-smart",
+      "before": {
+        "2.5.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.6.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "net.minidev:json-smart",
+      "before": {
+        "2.5.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.6.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.apache.commons:commons-lang3",
+      "before": {
+        "3.18.0": [
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "3.20.0": [
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.apache.tomcat.embed:tomcat-embed-core",
+      "before": {
+        "10.1.61": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "11.0.27": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.apache.tomcat.embed:tomcat-embed-el",
+      "before": {
+        "10.1.61": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "11.0.27": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.apache.tomcat.embed:tomcat-embed-websocket",
+      "before": {
+        "10.1.61": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "11.0.27": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.awaitility:awaitility",
+      "before": {
+        "4.2.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.3.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.bouncycastle:bcprov-jdk18on",
+      "before": {
+        "1.85": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "1.85.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.hk2:hk2-locator",
+      "before": {
+        "3.0.6": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.hk2:hk2-utils",
+      "before": {
+        "3.0.6": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.hk2:osgi-resource-locator",
+      "before": {
+        "1.0.3": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "3.0.0": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.jersey.connectors:jersey-apache-connector",
+      "before": {
+        "3.1.11": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "3.0.5": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.jersey.containers:jersey-container-servlet",
+      "before": {
+        "3.1.11": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.jersey.containers:jersey-container-servlet-core",
+      "before": {
+        "3.1.11": [
+          "discovery-server"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.glassfish.jersey.core:jersey-client",
+      "before": {
+        "3.1.11": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.jersey.core:jersey-common",
+      "before": {
+        "3.1.11": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.jersey.core:jersey-server",
+      "before": {
+        "3.1.11": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.glassfish.jersey.inject:jersey-hk2",
+      "before": {
+        "3.1.11": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.hibernate.common:hibernate-commons-annotations",
+      "before": {
+        "7.0.3.Final": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.hibernate.models:hibernate-models",
+      "before": {},
+      "after": {
+        "1.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.hibernate.orm:hibernate-core",
+      "before": {
+        "6.6.53.Final": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.4.13.Final": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.hibernate.validator:hibernate-validator",
+      "before": {
+        "8.0.3.Final": [
+          "api-gateway",
+          "auth-service",
+          "backend"
+        ]
+      },
+      "after": {
+        "9.1.5.Final": [
+          "api-gateway",
+          "auth-service",
+          "backend"
+        ]
+      }
+    },
+    {
+      "artifact": "org.javassist:javassist",
+      "before": {
+        "3.30.2-GA": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "3.33.0-GA": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.jspecify:jspecify",
+      "before": {
+        "1.0.1": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "1.0.1": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.junit.jupiter:junit-jupiter",
+      "before": {
+        "5.12.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "6.0.3": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.junit.jupiter:junit-jupiter-api",
+      "before": {
+        "5.12.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "6.0.3": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.junit.jupiter:junit-jupiter-engine",
+      "before": {
+        "5.12.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "6.0.3": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.junit.jupiter:junit-jupiter-params",
+      "before": {
+        "5.12.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "6.0.3": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.junit.platform:junit-platform-commons",
+      "before": {
+        "1.12.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "6.0.3": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.junit.platform:junit-platform-engine",
+      "before": {
+        "1.12.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "6.0.3": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.latencyutils:LatencyUtils",
+      "before": {
+        "2.0.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.mockito:mockito-core",
+      "before": {
+        "5.17.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "5.23.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.mockito:mockito-junit-jupiter",
+      "before": {
+        "5.17.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "5.23.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.slf4j:jul-to-slf4j",
+      "before": {
+        "2.0.18": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.0.20": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.slf4j:slf4j-api",
+      "before": {
+        "2.0.18": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.0.20": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-actuator",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-autoconfigure",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-cache",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-configuration-metadata",
+      "before": {
+        "3.5.16": [
+          "api-gateway"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-data-commons",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-data-jpa",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-data-jpa-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "notification-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-freemarker",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-health",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-hibernate",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-http-client",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-http-codec",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-http-converter",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-jackson",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-jackson2",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-jdbc",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-jdbc-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "notification-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-jpa",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-jpa-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "notification-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-micrometer-metrics",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-micrometer-observation",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-netty",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-persistence",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-properties-migrator",
+      "before": {
+        "3.5.16": [
+          "api-gateway"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-reactor",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-reactor-netty",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-restclient",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-resttestclient",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-security",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-security-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-servlet",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-sql",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-actuator",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-cache",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-data-jpa",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-data-jpa-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "notification-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-freemarker",
+      "before": {
+        "3.5.16": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-jackson",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-jackson-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-jdbc",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-jdbc-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "notification-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-json",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-logging",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-micrometer-metrics",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-reactor-netty",
+      "before": {
+        "3.5.16": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-restclient",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-security",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-security-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-test",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-tomcat",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-tomcat-runtime",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-validation",
+      "before": {
+        "3.5.16": [
+          "api-gateway",
+          "auth-service",
+          "backend"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-web",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-webflux",
+      "before": {
+        "3.5.16": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-webmvc",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-starter-webmvc-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-test",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-test-autoconfigure",
+      "before": {
+        "3.5.16": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-tomcat",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-transaction",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-validation",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-web-server",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-webflux",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-webmvc",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.boot:spring-boot-webmvc-test",
+      "before": {},
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-commons",
+      "before": {
+        "4.3.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-context",
+      "before": {
+        "4.3.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-gateway-server",
+      "before": {
+        "4.3.5": [
+          "api-gateway"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-gateway-server-webflux",
+      "before": {
+        "4.3.5": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-loadbalancer",
+      "before": {
+        "4.3.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-netflix-eureka-client",
+      "before": {
+        "4.3.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "5.0.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-netflix-eureka-server",
+      "before": {
+        "4.3.3": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "5.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-openfeign-core",
+      "before": {
+        "4.3.3": [
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-starter",
+      "before": {
+        "4.3.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-starter-gateway-server-webflux",
+      "before": {
+        "4.3.5": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-starter-loadbalancer",
+      "before": {
+        "4.3.3": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-starter-netflix-eureka-client",
+      "before": {
+        "4.3.3": [
+          "api-gateway",
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "5.0.3": [
+          "api-gateway",
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-starter-netflix-eureka-server",
+      "before": {
+        "4.3.3": [
+          "discovery-server"
+        ]
+      },
+      "after": {
+        "5.0.3": [
+          "discovery-server"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.cloud:spring-cloud-starter-openfeign",
+      "before": {
+        "4.3.3": [
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      },
+      "after": {
+        "5.0.4": [
+          "auth-service",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.data:spring-data-commons",
+      "before": {
+        "3.5.13": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.data:spring-data-jpa",
+      "before": {
+        "3.5.13": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "4.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.security:spring-security-config",
+      "before": {
+        "6.5.11": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.security:spring-security-core",
+      "before": {
+        "6.5.11": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.security:spring-security-crypto",
+      "before": {
+        "6.5.11": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.1.2": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.security:spring-security-test",
+      "before": {},
+      "after": {
+        "7.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework.security:spring-security-web",
+      "before": {
+        "6.5.11": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.1.2": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-aop",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-aspects",
+      "before": {
+        "6.2.19": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-beans",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-context",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-context-support",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway",
+          "auth-service",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-core",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-expression",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-jcl",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {}
+    },
+    {
+      "artifact": "org.springframework:spring-jdbc",
+      "before": {
+        "6.2.19": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-orm",
+      "before": {
+        "6.2.19": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-test",
+      "before": {
+        "6.2.19": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-tx",
+      "before": {
+        "6.2.19": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-web",
+      "before": {
+        "6.2.19": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-webflux",
+      "before": {
+        "6.2.19": [
+          "api-gateway"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
+      "artifact": "org.springframework:spring-webmvc",
+      "before": {
+        "6.2.19": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "7.0.10": [
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.xmlunit:xmlunit-core",
+      "before": {
+        "2.10.4": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.11.0": [
+          "auth-service",
+          "backend",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "org.yaml:snakeyaml",
+      "before": {
+        "2.4": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      },
+      "after": {
+        "2.6": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "tools.jackson.core:jackson-core",
+      "before": {},
+      "after": {
+        "3.1.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    },
+    {
+      "artifact": "tools.jackson.core:jackson-databind",
+      "before": {},
+      "after": {
+        "3.1.7": [
+          "api-gateway",
+          "auth-service",
+          "backend",
+          "discovery-server",
+          "notification-service",
+          "order-service",
+          "payment-service",
+          "product-service",
+          "recommendation-service",
+          "service-common"
+        ]
+      }
+    }
+  ]
+}

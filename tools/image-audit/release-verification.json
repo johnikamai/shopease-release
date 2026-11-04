@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-30",
+  "branch": "feature/microservices-migration",
+  "head": "525a051e4b7fc6e0a4dcf607fa06dc19f09647d4",
+  "records": 1317,
+  "visible": 15,
+  "hidden": 1302,
+  "newlyRestoredIds": [
+    1200
+  ],
+  "newRightsHolds": 27,
+  "remainingIdentityPhotoCandidates": 442,
+  "outstandingPackagingUses": 27,
+  "publishedUnresolvedPackagingUses": 0,
+  "archives": 1938,
+  "legacyStaticFilesPreserved": 1248,
+  "tests": {
+    "java": 360,
+    "frontend": 42,
+    "maintenance": 13,
+    "total": 415,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "gatewayReleaseGroups": 23,
+    "gatewayRouteGroups": 3
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 60,
+    "unusedWarningsRemoved": 43
+  },
+  "productionBuild": "passed with validation-only HTTPS API placeholder",
+  "deploymentConfiguration": "official schema validation passed; Docker/cloud execution unverified",
+  "activeStaffBrowser": "blocked: saved fixtures are suspended; no permissions changed",
+  "productionReady": false,
+  "commitPushMergeDeployPerformed": false,
+  "report": "docs/RELEASE_PREPARATION.md"
+}

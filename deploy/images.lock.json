@@ -1,0 +1,8 @@
+{
+  "qualificationDate": "2026-11-01",
+  "javaBuild": "eclipse-temurin:21.0.13_9-jdk-ubi10-minimal@sha256:3ad3a4cd6682b358bfece8d760c5e4eee7289e4a44d89f3645107015787f09ad",
+  "javaRuntime": "eclipse-temurin:21.0.13_9-jre-ubi10-minimal@sha256:981554315ec8b9d55b35307d3e514e22a409277ae932a5c73ba5605bfeb71eef",
+  "mavenDistribution": "maven:3.9.16-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320",
+  "mysqlBase": "container-registry.oracle.com/mysql/community-server:8.4.13@sha256:68d16b54ba323db45375337dc8289b4e8508f5bef51a634c92b7b76bb393df52",
+  "notes": "Exact base digests; MySQL additionally installs current security fixes for five OS packages. Final image IDs and package versions are recorded in the qualification report. Re-scan every build; base digests do not pin package repository contents."
+}

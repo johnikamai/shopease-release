@@ -1,0 +1,8674 @@
+{
+  "date": "2026-10-31",
+  "baselineModules": 10,
+  "updatedModules": 10,
+  "beforePackageVersions": 283,
+  "afterPackageVersions": 214,
+  "changes": [
+    {
+      "package": "ch.qos.logback:logback-classic",
+      "before": {
+        "1.5.11": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "1.5.12": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.5.34": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "ch.qos.logback:logback-core",
+      "before": {
+        "1.5.11": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "1.5.12": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.5.34": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.jackson.core:jackson-annotations",
+      "before": {
+        "2.17.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.18.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.21": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.jackson.core:jackson-core",
+      "before": {
+        "2.17.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.18.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.21.7": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.jackson.core:jackson-databind",
+      "before": {
+        "2.17.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.18.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.21.7": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.jackson.dataformat:jackson-dataformat-xml",
+      "before": {
+        "2.17.2": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.21.7": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8",
+      "before": {
+        "2.17.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.18.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.21.7": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+      "before": {
+        "2.17.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.18.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.21.7": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.jackson.module:jackson-module-parameter-names",
+      "before": {
+        "2.17.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.18.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.21.7": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml.woodstox:woodstox-core",
+      "before": {
+        "6.2.1": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        },
+        "6.7.0": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "7.1.1": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.fasterxml:classmate",
+      "before": {
+        "1.7.0": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "1.7.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.google.code.gson:gson",
+      "before": {
+        "2.10.1": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "2.13.2": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.google.errorprone:error_prone_annotations",
+      "before": {
+        "2.23.0": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "2.41.0": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        },
+        "2.50.0": {
+          "discovery-server": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.google.guava:failureaccess",
+      "before": {
+        "1.0.2": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "1.0.3": {
+          "discovery-server": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.google.guava:guava",
+      "before": {
+        "33.0.0-jre": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "33.7.2-jre": {
+          "discovery-server": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.google.j2objc:j2objc-annotations",
+      "before": {
+        "2.8": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "3.1": {
+          "discovery-server": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.h2database:h2",
+      "before": {
+        "2.2.224": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ]
+        },
+        "2.3.232": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "2.3.232": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.mysql:mysql-connector-j",
+      "before": {
+        "8.3.0": {
+          "auth-service": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        },
+        "9.1.0": {
+          "backend": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "9.7.0": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.netflix.eureka:eureka-client",
+      "before": {
+        "2.0.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.0.6": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.netflix.eureka:eureka-client-jersey3",
+      "before": {
+        "2.0.3": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.0.6": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.netflix.eureka:eureka-core",
+      "before": {
+        "2.0.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.0.6": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.netflix.eureka:eureka-core-jersey3",
+      "before": {
+        "2.0.3": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.0.6": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.thoughtworks.xstream:xstream",
+      "before": {
+        "1.4.20": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.4.21": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "com.zaxxer:HikariCP",
+      "before": {
+        "5.1.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.3.3": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "commons-codec:commons-codec",
+      "before": {
+        "1.16.1": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.18.0": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "commons-configuration:commons-configuration",
+      "before": {
+        "1.10": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "commons-fileupload:commons-fileupload",
+      "before": {
+        "1.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.6.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "commons-io:commons-io",
+      "before": {
+        "2.11.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "commons-lang:commons-lang",
+      "before": {
+        "2.6": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "commons-logging:commons-logging",
+      "before": {
+        "1.3.3": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "io.github.openfeign.form:feign-form",
+      "before": {
+        "3.8.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "io.github.openfeign.form:feign-form-spring",
+      "before": {
+        "3.8.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "io.github.openfeign:feign-core",
+      "before": {
+        "13.3": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "13.6.1": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.github.openfeign:feign-form",
+      "before": {},
+      "after": {
+        "13.6.1": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.github.openfeign:feign-form-spring",
+      "before": {},
+      "after": {
+        "13.6.1": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.github.openfeign:feign-slf4j",
+      "before": {
+        "13.3": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "13.6.1": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.jsonwebtoken:jjwt-api",
+      "before": {
+        "0.12.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "0.12.7": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.jsonwebtoken:jjwt-impl",
+      "before": {
+        "0.12.5": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "0.12.7": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.jsonwebtoken:jjwt-jackson",
+      "before": {
+        "0.12.5": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "0.12.7": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.micrometer:micrometer-commons",
+      "before": {
+        "1.13.6": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "1.14.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.15.12": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.micrometer:micrometer-core",
+      "before": {
+        "1.13.6": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.15.12": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.micrometer:micrometer-jakarta9",
+      "before": {
+        "1.13.6": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.15.12": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.micrometer:micrometer-observation",
+      "before": {
+        "1.13.6": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "1.14.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.15.12": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-buffer",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-codec",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-codec-dns",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-codec-http",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-codec-http2",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-codec-socks",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-common",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-handler",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-handler-proxy",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-resolver",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-resolver-dns",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-resolver-dns-classes-macos",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-resolver-dns-native-macos",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-transport",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-transport-classes-epoll",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-transport-native-epoll",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.netty:netty-transport-native-unix-common",
+      "before": {
+        "4.1.114.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.1.139.Final": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.projectreactor.addons:reactor-extra",
+      "before": {
+        "3.5.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.projectreactor.netty:reactor-netty-core",
+      "before": {
+        "1.1.23": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.2.18": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.projectreactor.netty:reactor-netty-http",
+      "before": {
+        "1.1.23": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.2.18": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.projectreactor:reactor-core",
+      "before": {
+        "3.6.11": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.7.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "io.smallrye:jandex",
+      "before": {
+        "3.1.2": {
+          "auth-service": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        },
+        "3.2.0": {
+          "backend": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "3.2.0": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "jakarta.activation:jakarta.activation-api",
+      "before": {
+        "2.1.3": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "2.1.4": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "jakarta.xml.bind:jakarta.xml.bind-api",
+      "before": {
+        "4.0.2": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "4.0.5": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "net.bytebuddy:byte-buddy",
+      "before": {
+        "1.14.19": {
+          "notification-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ]
+        },
+        "1.18.11": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "1.17.8": {
+          "notification-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ]
+        },
+        "1.18.11": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "net.bytebuddy:byte-buddy-agent",
+      "before": {
+        "1.14.19": {
+          "notification-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ]
+        },
+        "1.18.11": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "1.17.8": {
+          "notification-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ]
+        },
+        "1.18.11": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "net.minidev:accessors-smart",
+      "before": {
+        "2.5.1": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "2.5.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "net.minidev:json-smart",
+      "before": {
+        "2.5.1": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "2.5.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.antlr:antlr4-runtime",
+      "before": {
+        "4.13.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.13.2": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.commons:commons-lang3",
+      "before": {},
+      "after": {
+        "3.18.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.commons:commons-text",
+      "before": {},
+      "after": {
+        "1.13.0": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.httpcomponents.client5:httpclient5",
+      "before": {
+        "5.3.1": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "5.6.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.httpcomponents.core5:httpcore5",
+      "before": {
+        "5.2.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "5.4.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.httpcomponents.core5:httpcore5-h2",
+      "before": {
+        "5.2.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "5.4.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.httpcomponents:httpclient",
+      "before": {
+        "4.5.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.5.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.logging.log4j:log4j-api",
+      "before": {
+        "2.23.1": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.24.3": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.25.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.logging.log4j:log4j-to-slf4j",
+      "before": {
+        "2.23.1": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.24.3": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.25.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.tomcat.embed:tomcat-embed-core",
+      "before": {
+        "10.1.31": {
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "10.1.34": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "10.1.61": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.tomcat.embed:tomcat-embed-el",
+      "before": {
+        "10.1.31": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "10.1.34": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "10.1.61": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.apache.tomcat.embed:tomcat-embed-websocket",
+      "before": {
+        "10.1.31": {
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "10.1.34": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "10.1.61": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.aspectj:aspectjweaver",
+      "before": {
+        "1.9.22.1": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.9.25.1": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.assertj:assertj-core",
+      "before": {
+        "3.25.3": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "3.26.3": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "3.27.7": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.bouncycastle:bcprov-jdk18on",
+      "before": {
+        "1.78": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "1.85": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.checkerframework:checker-qual",
+      "before": {
+        "3.41.0": {
+          "api-gateway": [
+            "runtime"
+          ],
+          "auth-service": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "org.codehaus.woodstox:stax2-api",
+      "before": {
+        "4.2.1": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        },
+        "4.2.2": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.2.2": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.eclipse.angus:angus-activation",
+      "before": {
+        "2.0.2": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "2.0.3": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.freemarker:freemarker",
+      "before": {
+        "2.3.33": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.3.35": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.hk2.external:aopalliance-repackaged",
+      "before": {
+        "3.0.6": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "org.glassfish.jaxb:jaxb-core",
+      "before": {
+        "4.0.5": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "4.0.9": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jaxb:jaxb-runtime",
+      "before": {
+        "4.0.5": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "4.0.9": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jaxb:txw2",
+      "before": {
+        "4.0.5": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "4.0.9": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jersey.connectors:jersey-apache-connector",
+      "before": {
+        "3.1.9": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.1.11": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jersey.containers:jersey-container-servlet",
+      "before": {
+        "3.1.9": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.1.11": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jersey.containers:jersey-container-servlet-core",
+      "before": {
+        "3.1.9": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.1.11": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jersey.core:jersey-client",
+      "before": {
+        "3.1.9": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.1.11": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jersey.core:jersey-common",
+      "before": {
+        "3.1.9": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.1.11": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jersey.core:jersey-server",
+      "before": {
+        "3.1.9": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.1.11": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.glassfish.jersey.inject:jersey-hk2",
+      "before": {
+        "3.1.9": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.1.11": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.hamcrest:hamcrest",
+      "before": {
+        "2.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "3.0": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.hibernate.common:hibernate-commons-annotations",
+      "before": {
+        "6.0.6.Final": {
+          "auth-service": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        },
+        "7.0.3.Final": {
+          "backend": [
+            "runtime"
+          ]
+        }
+      },
+      "after": {
+        "7.0.3.Final": {
+          "auth-service": [
+            "runtime"
+          ],
+          "backend": [
+            "runtime"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.hibernate.orm:hibernate-core",
+      "before": {
+        "6.5.3.Final": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.6.4.Final": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.6.53.Final": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.hibernate.validator:hibernate-validator",
+      "before": {
+        "8.0.1.Final": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ]
+        },
+        "8.0.2.Final": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "8.0.3.Final": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.jboss.logging:jboss-logging",
+      "before": {
+        "3.5.3.Final": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        },
+        "3.6.1.Final": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.6.3.Final": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "runtime"
+          ],
+          "order-service": [
+            "runtime"
+          ],
+          "payment-service": [
+            "runtime"
+          ],
+          "product-service": [
+            "runtime"
+          ],
+          "recommendation-service": [
+            "runtime"
+          ],
+          "service-common": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.jspecify:jspecify",
+      "before": {},
+      "after": {
+        "1.0.1": {
+          "discovery-server": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.junit.jupiter:junit-jupiter",
+      "before": {
+        "5.10.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "5.11.4": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "5.12.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.junit.jupiter:junit-jupiter-api",
+      "before": {
+        "5.10.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "5.11.4": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "5.12.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.junit.jupiter:junit-jupiter-engine",
+      "before": {
+        "5.10.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "5.11.4": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "5.12.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.junit.jupiter:junit-jupiter-params",
+      "before": {
+        "5.10.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "5.11.4": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "5.12.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.junit.platform:junit-platform-commons",
+      "before": {
+        "1.10.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "1.11.4": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "1.12.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.junit.platform:junit-platform-engine",
+      "before": {
+        "1.10.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "1.11.4": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "1.12.2": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.mockito:mockito-core",
+      "before": {
+        "5.11.0": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "5.14.2": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "5.17.0": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.mockito:mockito-junit-jupiter",
+      "before": {
+        "5.11.0": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "5.14.2": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "5.17.0": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.ow2.asm:asm",
+      "before": {
+        "9.6": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "9.7.1": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.slf4j:jul-to-slf4j",
+      "before": {
+        "2.0.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.0.18": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.slf4j:slf4j-api",
+      "before": {
+        "2.0.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.0.18": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-actuator",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-autoconfigure",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-configuration-metadata",
+      "before": {},
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "runtime"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-properties-migrator",
+      "before": {},
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-actuator",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-aop",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-cache",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-data-jpa",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-freemarker",
+      "before": {
+        "3.3.5": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-jdbc",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-json",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-logging",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-reactor-netty",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-security",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-test",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-tomcat",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-validation",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-web",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-starter-webflux",
+      "before": {
+        "3.3.5": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-test",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.boot:spring-boot-test-autoconfigure",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "3.5.16": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-commons",
+      "before": {
+        "4.1.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-context",
+      "before": {
+        "4.1.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-gateway-server",
+      "before": {
+        "4.1.5": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.5": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-gateway-server-webflux",
+      "before": {},
+      "after": {
+        "4.3.5": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-loadbalancer",
+      "before": {
+        "4.1.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-netflix-eureka-client",
+      "before": {
+        "4.1.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-netflix-eureka-server",
+      "before": {
+        "4.1.3": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-openfeign-core",
+      "before": {
+        "4.1.3": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-starter",
+      "before": {
+        "4.1.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-starter-gateway",
+      "before": {
+        "4.1.5": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-starter-gateway-server-webflux",
+      "before": {},
+      "after": {
+        "4.3.5": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-starter-loadbalancer",
+      "before": {
+        "4.1.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-starter-netflix-eureka-client",
+      "before": {
+        "4.1.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-starter-netflix-eureka-server",
+      "before": {
+        "4.1.3": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "discovery-server": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.cloud:spring-cloud-starter-openfeign",
+      "before": {
+        "4.1.3": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "4.3.3": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.data:spring-data-commons",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.13": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.data:spring-data-jpa",
+      "before": {
+        "3.3.5": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "3.4.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "3.5.13": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.security:spring-security-config",
+      "before": {
+        "6.3.4": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.4.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.5.11": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.security:spring-security-core",
+      "before": {
+        "6.3.4": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.4.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.5.11": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.security:spring-security-crypto",
+      "before": {
+        "6.3.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.4.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.5.11": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework.security:spring-security-rsa",
+      "before": {
+        "1.1.3": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {}
+    },
+    {
+      "package": "org.springframework.security:spring-security-web",
+      "before": {
+        "6.3.4": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.4.2": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.5.11": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-aop",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-aspects",
+      "before": {
+        "6.1.14": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-beans",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-context",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-context-support",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-core",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-expression",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-jcl",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-jdbc",
+      "before": {
+        "6.1.14": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-orm",
+      "before": {
+        "6.1.14": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-test",
+      "before": {
+        "6.1.14": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-tx",
+      "before": {
+        "6.1.14": {
+          "auth-service": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-web",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-webflux",
+      "before": {
+        "6.1.14": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "api-gateway": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.springframework:spring-webmvc",
+      "before": {
+        "6.1.14": {
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "6.2.1": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "6.2.19": {
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.xmlunit:xmlunit-core",
+      "before": {
+        "2.10.0": {
+          "backend": [
+            "test"
+          ]
+        },
+        "2.9.1": {
+          "auth-service": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      },
+      "after": {
+        "2.10.4": {
+          "auth-service": [
+            "test"
+          ],
+          "backend": [
+            "test"
+          ],
+          "notification-service": [
+            "test"
+          ],
+          "order-service": [
+            "test"
+          ],
+          "payment-service": [
+            "test"
+          ],
+          "product-service": [
+            "test"
+          ],
+          "recommendation-service": [
+            "test"
+          ],
+          "service-common": [
+            "test"
+          ]
+        }
+      }
+    },
+    {
+      "package": "org.yaml:snakeyaml",
+      "before": {
+        "2.2": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        },
+        "2.3": {
+          "backend": [
+            "compile"
+          ]
+        }
+      },
+      "after": {
+        "2.4": {
+          "api-gateway": [
+            "compile"
+          ],
+          "auth-service": [
+            "compile"
+          ],
+          "backend": [
+            "compile"
+          ],
+          "discovery-server": [
+            "compile"
+          ],
+          "notification-service": [
+            "compile"
+          ],
+          "order-service": [
+            "compile"
+          ],
+          "payment-service": [
+            "compile"
+          ],
+          "product-service": [
+            "compile"
+          ],
+          "recommendation-service": [
+            "compile"
+          ],
+          "service-common": [
+            "compile"
+          ]
+        }
+      }
+    }
+  ]
+}

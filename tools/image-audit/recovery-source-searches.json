@@ -1,0 +1,1159 @@
+{
+  "scope": "Candidate search results only; presence is not identity or permission approval. No-result searches do not prove a photograph is unavailable elsewhere.",
+  "queries": [
+    {
+      "id": 1042,
+      "query": "\"Buds3 Pro\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Buds3+Pro%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1043,
+      "query": "\"Watch7\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Watch7%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Galaxy Watch7.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Galaxy_Watch7.jpg",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": 1045,
+      "query": "\"980 PRO\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22980+PRO%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:2023 Napęd Samsung 980 PRO Plus 500GB (1).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:2023_Nap%C4%99d_Samsung_980_PRO_Plus_500GB_(1).jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Asus Strix RTX 4090 operational.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asus_Strix_RTX_4090_operational.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Asus Strix RTX 4090 operational corner view.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asus_Strix_RTX_4090_operational_corner_view.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Samsung 980 PRO PCIe 4.0 NVMe SSD 1TB-bottom PNr°0916.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_980_PRO_PCIe_4.0_NVMe_SSD_1TB-bottom_PNr%C2%B00916.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1150,
+      "query": "\"MacBook Pro\" \"M1 Pro\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22MacBook+Pro%22+%22M1+Pro%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Apple M1 Pro.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Apple_M1_Pro.png",
+          "license": "CC0"
+        },
+        {
+          "title": "File:Apple Macbook Pro 14\" 2021 - Back cover.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Apple_Macbook_Pro_14%22_2021_-_Back_cover.png",
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "File:MacBook Pro 16 (M1 Pro, 2021) - Wikipedia.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:MacBook Pro 16 (M1 Pro, 2021) - Wikipedia (2).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia_(2).jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1153,
+      "query": "\"Yoga 920\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Yoga+920%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1154,
+      "query": "\"XPS 13 9300\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22XPS+13+9300%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Dell XPS 13 9300.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Dell_XPS_13_9300.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Dell XPS 13 9350 and 9300.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Dell_XPS_13_9350_and_9300.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1172,
+      "query": "intitle:AirPods",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3AAirPods+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:AirPods 3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AirPods_3.jpg",
+          "license": "CC0"
+        },
+        {
+          "title": "File:AirPods 4 ANC and case.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AirPods_4_ANC_and_case.jpg",
+          "license": "CC0"
+        },
+        {
+          "title": "File:AirPods 4 and AirPods Pro 2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AirPods_4_and_AirPods_Pro_2.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:AirPods Pro 3 und AirPods Pro 2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_und_AirPods_Pro_2.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1173,
+      "query": "\"AirPods Max\" silver",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22AirPods+Max%22+silver+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1177,
+      "query": "\"MagSafe Battery Pack\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22MagSafe+Battery+Pack%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:MagSafe (iPhone).png",
+          "source": "https://commons.wikimedia.org/wiki/File:MagSafe_(iPhone).png",
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "File:MagSafe and USB-C Cable Charger for iPhone.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:MagSafe_and_USB-C_Cable_Charger_for_iPhone.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1178,
+      "query": "\"Apple Watch Series 4\" gold",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Apple+Watch+Series+4%22+gold+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:AppleWatchSeries12.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AppleWatchSeries12.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Apple Watch (black & gold).jpeg",
+          "source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(black_%26_gold).jpeg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Apple Watch (black & gold).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(black_%26_gold).jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Apple Watch (black & gold).png",
+          "source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(black_%26_gold).png",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1179,
+      "query": "\"Beats Flex\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Beats+Flex%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1193,
+      "query": "intitle:\"iPhone 5s\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3A%22iPhone+5s%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Apple iPhone 5s (15028878316).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_5s_(15028878316).jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:IPhone 5S main camera.png",
+          "source": "https://commons.wikimedia.org/wiki/File:IPhone_5S_main_camera.png",
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "File:IPhone 5S power button.png",
+          "source": "https://commons.wikimedia.org/wiki/File:IPhone_5S_power_button.png",
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "File:IPhone 5s.png",
+          "source": "https://commons.wikimedia.org/wiki/File:IPhone_5s.png",
+          "license": "CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": 1194,
+      "query": "intitle:\"iPhone 6\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3A%22iPhone+6%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Apple iPhone 6 (Gold) - Front.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_6_(Gold)_-_Front.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:IPhone 6 & 6 Plus.png",
+          "source": "https://commons.wikimedia.org/wiki/File:IPhone_6_%26_6_Plus.png",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Iphone 6 & 6Plus.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Iphone_6_%26_6Plus.jpg",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "File:Iphone 6 Corner View (188033389).jpeg",
+          "source": "https://commons.wikimedia.org/wiki/File:Iphone_6_Corner_View_(188033389).jpeg",
+          "license": "CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": 1195,
+      "query": "intitle:\"iPhone 13 Pro\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3A%22iPhone+13+Pro%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Mapillary (Satsuka Osaka) 2026-03-30 03H05M02S000 (2347421665744263 at 0sb6gRorKDElUXf58AW732) taken with Apple iPhone 13 Pro Max taken with Apple iPhone 13 Pro Max.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mapillary_(Satsuka_Osaka)_2026-03-30_03H05M02S000_(2347421665744263_at_0sb6gRorKDElUXf58AW732)_taken_with_Apple_iPhone_13_Pro_Max_taken_with_Apple_iPhone_13_Pro_Max.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Mapillary (Satsuka Osaka) 2026-03-30 03H06M33S000 (26969870562597692 at 0sb6gRorKDElUXf58AW732) taken with Apple iPhone 13 Pro Max taken with Apple iPhone 13 Pro Max.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mapillary_(Satsuka_Osaka)_2026-03-30_03H06M33S000_(26969870562597692_at_0sb6gRorKDElUXf58AW732)_taken_with_Apple_iPhone_13_Pro_Max_taken_with_Apple_iPhone_13_Pro_Max.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Mapillary (Satsuka Osaka) 2026-03-30 03H09M52S000 (947718741490465 at 0sb6gRorKDElUXf58AW732) taken with Apple iPhone 13 Pro Max taken with Apple iPhone 13 Pro Max.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mapillary_(Satsuka_Osaka)_2026-03-30_03H09M52S000_(947718741490465_at_0sb6gRorKDElUXf58AW732)_taken_with_Apple_iPhone_13_Pro_Max_taken_with_Apple_iPhone_13_Pro_Max.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Mapillary (Satsuka Osaka) 2026-03-30 03H12M43S000 (960597019784890 at 0sb6gRorKDElUXf58AW732) taken with Apple iPhone 13 Pro Max taken with Apple iPhone 13 Pro Max.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mapillary_(Satsuka_Osaka)_2026-03-30_03H12M43S000_(960597019784890_at_0sb6gRorKDElUXf58AW732)_taken_with_Apple_iPhone_13_Pro_Max_taken_with_Apple_iPhone_13_Pro_Max.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1196,
+      "query": "intitle:\"iPhone X\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3A%22iPhone+X%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1197,
+      "query": "\"Oppo A57\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Oppo+A57%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:OPPO Reno 6 Pro+ back.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:OPPO_Reno_6_Pro%2B_back.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Wow peacock real shine.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Wow_peacock_real_shine.jpg",
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "File:YulongXueShan from the upper track.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:YulongXueShan_from_the_upper_track.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:北京钟鼓楼.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E9%92%9F%E9%BC%93%E6%A5%BC.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1198,
+      "query": "\"Oppo F19 Pro\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Oppo+F19+Pro%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Adalajnivav infinity.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Adalajnivav_infinity.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Annapurna mountain from khumai dada.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Annapurna_mountain_from_khumai_dada.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Night birthday celebration.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Night_birthday_celebration.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Tana Macine of Local Nepali Village.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tana_Macine_of_Local_Nepali_Village.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1199,
+      "query": "\"Oppo K1\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Oppo+K1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1200,
+      "query": "\"Realme C35\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Realme+C35%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Collybia personata (Fr.) Z.M. He & Zhu L. Yang – stipe and hymenophore.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Collybia_personata_(Fr.)_Z.M._He_%26_Zhu_L._Yang_%E2%80%93_stipe_and_hymenophore.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Marsz 4 czerwca fot2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Marsz_4_czerwca_fot2.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Pomnik Lecha Bądkowskiego w Gdańsku.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pomnik_Lecha_B%C4%85dkowskiego_w_Gda%C5%84sku.jpg",
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "File:YB Praba with Navindran Palasendaram of UMHV at MAICCI Event.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:YB_Praba_with_Navindran_Palasendaram_of_UMHV_at_MAICCI_Event.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1201,
+      "query": "\"Realme X\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Realme+X%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1202,
+      "query": "\"Realme XT\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Realme+XT%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1203,
+      "query": "intitle:\"Samsung Galaxy S7\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3A%22Samsung+Galaxy+S7%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Cottage at Nuthurst West Sussex England - demonstrates poor quality of Samsung Galaxy S7 camera.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cottage_at_Nuthurst_West_Sussex_England_-_demonstrates_poor_quality_of_Samsung_Galaxy_S7_camera.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Samsung Galaxy S7 and S7 Edge.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S7_and_S7_Edge.png",
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "File:Samsung Galaxy S7 launch, Barcelona 2016 (24807897734).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S7_launch,_Barcelona_2016_(24807897734).jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:Samsung Galaxy S7 launch, Barcelona 2016 (24807901724).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S7_launch,_Barcelona_2016_(24807901724).jpg",
+          "license": "CC BY 2.0"
+        }
+      ]
+    },
+    {
+      "id": 1204,
+      "query": "intitle:\"Samsung Galaxy S8\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3A%22Samsung+Galaxy+S8%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Samsung Galaxy S8 (cropped).png",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S8_(cropped).png",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "File:Samsung Galaxy S8 Bixby.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S8_Bixby.jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:Samsung Galaxy S8 and S8+ logo.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S8_and_S8%2B_logo.png",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Samsung Galaxy S8 and S8 Plus.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S8_and_S8_Plus.png",
+          "license": "CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": 1205,
+      "query": "intitle:\"Samsung Galaxy S10\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=intitle%3A%22Samsung+Galaxy+S10%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:SAMSUNG Galaxy S10 5G & LG G6.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S10_5G_%26_LG_G6.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:SAMSUNG Galaxy S10 5G (10).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S10_5G_(10).jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:SAMSUNG Galaxy S10 5G (12).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S10_5G_(12).jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Samsung Galaxy S10+.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S10%2B.png",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1206,
+      "query": "\"Vivo S1\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Vivo+S1%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Ancient City Cyme-6.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ancient_City_Cyme-6.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Call for artists and other protest content shaheen bagh new delhi 7 jan 2020.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Call_for_artists_and_other_protest_content_shaheen_bagh_new_delhi_7_jan_2020.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Marks and Spencer Original Stall Leeds Kirkgate Market 2023.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Marks_and_Spencer_Original_Stall_Leeds_Kirkgate_Market_2023.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Yakshitha.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Yakshitha.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1207,
+      "query": "\"Vivo V9\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Vivo+V9%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1208,
+      "query": "\"Vivo X21\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Vivo+X21%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:551路用车（黑眼LV）.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:551%E8%B7%AF%E7%94%A8%E8%BD%A6%EF%BC%88%E9%BB%91%E7%9C%BCLV%EF%BC%89.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:The Drum Tower of Beijing.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Drum_Tower_of_Beijing.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:天津市华北医院.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%B8%82%E5%8D%8E%E5%8C%97%E5%8C%BB%E9%99%A2.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:陈亦侯旧居近景.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E9%99%88%E4%BA%A6%E4%BE%AF%E6%97%A7%E5%B1%85%E8%BF%91%E6%99%AF.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1214,
+      "query": "\"iPad mini\" \"2021\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22iPad+mini%22+%222021%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Homemade buns (12334335293).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Homemade_buns_(12334335293).jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:Pan (13153074074).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pan_(13153074074).jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:Roasted garlic and leek bread casserole (13277791525).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Roasted_garlic_and_leek_bread_casserole_(13277791525).jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:Vegetables (16096025054).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Vegetables_(16096025054).jpg",
+          "license": "CC BY 2.0"
+        }
+      ]
+    },
+    {
+      "id": 1215,
+      "query": "\"Galaxy Tab S8\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Galaxy+Tab+S8%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Galaxy Tab S8.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Galaxy_Tab_S8.png",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:IPad Pro 1st Generation and Samsung Galaxy Tab S8 Ultra's thickness.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:IPad_Pro_1st_Generation_and_Samsung_Galaxy_Tab_S8_Ultra%27s_thickness.jpg",
+          "license": "CC0"
+        },
+        {
+          "title": "File:SAMSUNG Galaxy Tab S8+, SAMSUNG Galaxy Z Fold 4, SAMSUNG Galaxy Z FLIP 4, SAMSUNG Galaxy Watch 5, SAMSUNG Galaxy Buds2 Pro.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Tab_S8%2B,_SAMSUNG_Galaxy_Z_Fold_4,_SAMSUNG_Galaxy_Z_FLIP_4,_SAMSUNG_Galaxy_Watch_5,_SAMSUNG_Galaxy_Buds2_Pro.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Samsung Galaxy Tab S8.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S8.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1355,
+      "query": "\"Air Jordan 1\" red black",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Air+Jordan+1%22+red+black+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Air Jordan 1 (29361675221).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Air_Jordan_1_(29361675221).jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:Air Jordan 1 Banned.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Nike Air Ship.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Nike_Air_Ship.jpg",
+          "license": "CC0"
+        },
+        {
+          "title": "File:QJMOTOR Race 600 on Chaoyang North Road.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:QJMOTOR_Race_600_on_Chaoyang_North_Road.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1356,
+      "query": "\"Future Rider\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Future+Rider%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1358,
+      "query": "\"Ultraboost Light\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Ultraboost+Light%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1360,
+      "query": "\"511\" \"Levi\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22511%22+%22Levi%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Eppleworth Viaduct - geograph.org.uk - 644480.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Eppleworth_Viaduct_-_geograph.org.uk_-_644480.jpg",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "File:French Memorial Certificates Are Given Heroes' Kin in the Hudson Observer of Jersey City, New Jersey on February 24, 1920, page 1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:French_Memorial_Certificates_Are_Given_Heroes%27_Kin_in_the_Hudson_Observer_of_Jersey_City,_New_Jersey_on_February_24,_1920,_page_1.jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Julius Cahn's official theatrical guide. (1896) (14781567392).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Julius_Cahn%27s_official_theatrical_guide._(1896)_(14781567392).jpg",
+          "license": "No restrictions"
+        },
+        {
+          "title": "File:Soil Survey of Tyler County, Texas - DPLA - 2bef187c2054cabc25dd470295550c56 (page 511).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Soil_Survey_of_Tyler_County,_Texas_-_DPLA_-_2bef187c2054cabc25dd470295550c56_(page_511).jpg",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1361,
+      "query": "\"Levi\" \"Trucker\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Levi%22+%22Trucker%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1373,
+      "query": "\"Prada\" \"Saffiano\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Prada%22+%22Saffiano%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1374,
+      "query": "\"Nike\" \"Hayward\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Nike%22+%22Hayward%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1376,
+      "query": "\"Datejust\" \"Everose\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Datejust%22+%22Everose%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1377,
+      "query": "\"Ingenieur\" \"aqua\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Ingenieur%22+%22aqua%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Fuerstbistum Speyer 1753.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fuerstbistum_Speyer_1753.jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Le Port des Sables D'Olonne.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_Port_des_Sables_D%27Olonne.jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Onziéme Cahier. - des Jardins anglo-chinois a la mode. - Prix 12 ll. ; Vue du kiosque de Rembouillet (sic) - estampe - Dessiné d'après nature par Bettini ; Pillement aqua forti - btv1b100243017.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Onzi%C3%A9me_Cahier._-_des_Jardins_anglo-chinois_a_la_mode._-_Prix_12_ll._;_Vue_du_kiosque_de_Rembouillet_(sic)_-_estampe_-_Dessin%C3%A9_d%27apr%C3%A8s_nature_par_Bettini_;_Pillement_aqua_forti_-_btv1b100243017.jpg",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1378,
+      "query": "\"Fossil\" \"Grant\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Fossil%22+%22Grant%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Asaphus kowalewskii 3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Asaphus_kowalewskii_3.jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Cylinder seal animals overpowered by gods Louvre AO19811.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cylinder_seal_animals_overpowered_by_gods_Louvre_AO19811.jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Homo Sapiens Idaltu.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Homo_Sapiens_Idaltu.JPG",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Hoploscaphitesnodosus.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hoploscaphitesnodosus.jpg",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1379,
+      "query": "\"Wayfarer\" black",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Wayfarer%22+black+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:20140711-OSEC-LSC-0583 (14648996252).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:20140711-OSEC-LSC-0583_(14648996252).jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Black Wayfarer Sunglasses with Pink Lipstick and Red Hair (16730061912).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_Wayfarer_Sunglasses_with_Pink_Lipstick_and_Red_Hair_(16730061912).jpg",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "File:Green Top with Sheer Floral Detail, Black Sunflower Shorts, Yellow Wedges and Wayfarer Sunglasses (19166274401).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Green_Top_with_Sheer_Floral_Detail,_Black_Sunflower_Shorts,_Yellow_Wedges_and_Wayfarer_Sunglasses_(19166274401).jpg",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "File:Jheronimus Bosch 112 black and white version 01.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_112_black_and_white_version_01.jpg",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1383,
+      "query": "\"Adidas\" \"Tiro\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Adidas%22+%22Tiro%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1400,
+      "query": "\"Meguiar\" \"Gold Class\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Meguiar%22+%22Gold+Class%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1401,
+      "query": "\"Citrus Wash\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Citrus+Wash%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1402,
+      "query": "\"3M\" \"microfiber\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%223M%22+%22microfiber%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1403,
+      "query": "\"Turtle Wax\" \"ceramic\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Turtle+Wax%22+%22ceramic%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1404,
+      "query": "\"Sonax\" \"wheel\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Sonax%22+%22wheel%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1405,
+      "query": "\"Armor All\" \"protectant\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Armor+All%22+%22protectant%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1406,
+      "query": "\"Wavex\" \"wax\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Wavex%22+%22wax%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1407,
+      "query": "\"Fusso\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Fusso%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Coronation-of-Artaxias-I.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Coronation-of-Artaxias-I.jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Fusso-genshi.gif",
+          "source": "https://commons.wikimedia.org/wiki/File:Fusso-genshi.gif",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "File:Fusso Brücke über die Julia, Tinizong GR 20190828-jag9889.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fusso_Br%C3%BCcke_%C3%BCber_die_Julia,_Tinizong_GR_20190828-jag9889.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Tigranes four Kings.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tigranes_four_Kings.jpg",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1408,
+      "query": "\"Adam\" \"graphene\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Adam%22+%22graphene%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1409,
+      "query": "\"Crystal Serum\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Crystal+Serum%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1410,
+      "query": "\"70mai\" \"A810\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%2270mai%22+%22A810%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1411,
+      "query": "\"DDPAI\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22DDPAI%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1412,
+      "query": "\"Roav\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Roav%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Floral illustrations of the seasons (Plate 48) (6049013049).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Floral_illustrations_of_the_seasons_(Plate_48)_(6049013049).jpg",
+          "license": "Public domain"
+        },
+        {
+          "title": "File:Mexican and Central American antiquities, calendar systems, and history; (1904) (14778927184).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mexican_and_Central_American_antiquities,_calendar_systems,_and_history;_(1904)_(14778927184).jpg",
+          "license": "No restrictions"
+        },
+        {
+          "title": "File:Purdue debris (1917) (14781659411).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Purdue_debris_(1917)_(14781659411).jpg",
+          "license": "No restrictions"
+        },
+        {
+          "title": "File:The botany of the Antarctic voyage of H.M. discovery ships Erebus and Terror in the Years 1839-1843 (6302431545).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_botany_of_the_Antarctic_voyage_of_H.M._discovery_ships_Erebus_and_Terror_in_the_Years_1839-1843_(6302431545).jpg",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1413,
+      "query": "\"Spigen\" \"OneTap\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Spigen%22+%22OneTap%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1414,
+      "query": "\"Baseus\" \"65W\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Baseus%22+%2265W%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1415,
+      "query": "\"Portronics\" \"Clamp\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Portronics%22+%22Clamp%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1416,
+      "query": "\"Garmin\" \"67W\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Garmin%22+%2267W%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1417,
+      "query": "\"Pioneer\" \"TS-R1651S\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Pioneer%22+%22TS-R1651S%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1418,
+      "query": "\"Sony\" \"AX3200\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Sony%22+%22AX3200%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1419,
+      "query": "\"JBL\" \"602\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22JBL%22+%22602%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1420,
+      "query": "\"Michelin\" \"gauge\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Michelin%22+%22gauge%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:La voie ferrée de la mine de fer d’Amance au Piroué – Carte Michelin, 1935.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:La_voie_ferr%C3%A9e_de_la_mine_de_fer_d%E2%80%99Amance_au_Pirou%C3%A9_%E2%80%93_Carte_Michelin,_1935.jpg",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": 1421,
+      "query": "\"Bosch\" \"EasyPump\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Bosch%22+%22EasyPump%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1422,
+      "query": "\"NOCO\" \"GB40\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22NOCO%22+%22GB40%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:NOCO 12-Volt Car Battery Clips - Car Jumper Cable (42059511091).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:NOCO_12-Volt_Car_Battery_Clips_-_Car_Jumper_Cable_(42059511091).jpg",
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "File:NOCO Genius Boost GB40 - Car Battery Booster Jump Starter (27189494027).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:NOCO_Genius_Boost_GB40_-_Car_Battery_Booster_Jump_Starter_(27189494027).jpg",
+          "license": "CC BY 2.0"
+        }
+      ]
+    },
+    {
+      "id": 1423,
+      "query": "\"Slime\" \"tire\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Slime%22+%22tire%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1424,
+      "query": "\"Goodyear\" \"jumper\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Goodyear%22+%22jumper%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1425,
+      "query": "\"Stanley\" \"inflator\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Stanley%22+%22inflator%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1426,
+      "query": "\"Bergmann\" \"Typhoon\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Bergmann%22+%22Typhoon%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1427,
+      "query": "\"Viair\" \"85P\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Viair%22+%2285P%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1428,
+      "query": "\"SensAiry\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22SensAiry%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1429,
+      "query": "\"Kensun\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Kensun%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1430,
+      "query": "\"Black\" \"Decker\" \"Dustbuster\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Black%22+%22Decker%22+%22Dustbuster%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Black & Decker Kruimeldieven at the Blokker, Winschoten (2018) 02.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_%26_Decker_Kruimeldieven_at_the_Blokker,_Winschoten_(2018)_02.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Black & Decker Kruimeldieven at the Blokker, Winschoten (2018) 04.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_%26_Decker_Kruimeldieven_at_the_Blokker,_Winschoten_(2018)_04.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Black & Decker Kruimeldieven at the Blokker, Winschoten (2018) 05.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_%26_Decker_Kruimeldieven_at_the_Blokker,_Winschoten_(2018)_05.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:Charade -27 answer (123439334).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Charade_-27_answer_(123439334).jpg",
+          "license": "CC BY 2.0"
+        }
+      ]
+    },
+    {
+      "id": 1431,
+      "query": "\"Baseus\" \"vacuum\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Baseus%22+%22vacuum%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1432,
+      "query": "\"Godrej\" \"aer\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Godrej%22+%22aer%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1433,
+      "query": "\"Little Trees\" \"Royal Pine\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Little+Trees%22+%22Royal+Pine%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1434,
+      "query": "\"California Scents\" \"Coronado\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22California+Scents%22+%22Coronado%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1435,
+      "query": "\"AutoPearl\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22AutoPearl%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1436,
+      "query": "\"Sparco\" \"cover\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Sparco%22+%22cover%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1437,
+      "query": "\"AmazonBasics\" \"lumbar\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22AmazonBasics%22+%22lumbar%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1438,
+      "query": "\"Drive Auto\" \"organizer\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Drive+Auto%22+%22organizer%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1439,
+      "query": "\"EcoNour\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22EcoNour%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1440,
+      "query": "\"Ultinon\" \"Pro9000\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Ultinon%22+%22Pro9000%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1441,
+      "query": "\"Osram\" \"Night Breaker\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Osram%22+%22Night+Breaker%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1442,
+      "query": "\"Auxbeam\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Auxbeam%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:AuxBeam-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AuxBeam-1.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:AuxBeam-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AuxBeam-3.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:AuxBeam-5.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AuxBeam-5.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:AuxBeam-8.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AuxBeam-8.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1443,
+      "query": "\"Ultinon\" \"WeatherVision\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Ultinon%22+%22WeatherVision%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1444,
+      "query": "\"Bosch\" \"Clear Advantage\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Bosch%22+%22Clear+Advantage%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1445,
+      "query": "\"Rain-X\" \"Latitude\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Rain-X%22+%22Latitude%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:Jeffrey Earnhardt Martinsville 2016.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Jeffrey_Earnhardt_Martinsville_2016.jpg",
+          "license": "CC BY-SA 2.0"
+        }
+      ]
+    },
+    {
+      "id": 1446,
+      "query": "\"Castrol\" \"EDGE\" \"5W-40\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Castrol%22+%22EDGE%22+%225W-40%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1447,
+      "query": "\"Motul\" \"8100\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Motul%22+%228100%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    },
+    {
+      "id": 1448,
+      "query": "\"Mobil 1\" \"ESP\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Mobil+1%22+%22ESP%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": [
+        {
+          "title": "File:2026-08-22 Motorsport, Großer Preis der Niederlande 2026, Porsche Mobil 1 Supercup STP 2577.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Gro%C3%9Fer_Preis_der_Niederlande_2026,_Porsche_Mobil_1_Supercup_STP_2577.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:2026-08-22 Motorsport, Großer Preis der Niederlande 2026, Porsche Mobil 1 Supercup STP 2616.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Gro%C3%9Fer_Preis_der_Niederlande_2026,_Porsche_Mobil_1_Supercup_STP_2616.jpg",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "File:2026-08-22 Motorsport, Großer Preis der Niederlande 2026, Porsche Mobil 1 Supercup STP 2686.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Gro%C3%9Fer_Preis_der_Niederlande_2026,_Porsche_Mobil_1_Supercup_STP_2686.jpg",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": 1449,
+      "query": "\"Bosch\" \"DOT 4\"",
+      "request": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Bosch%22+%22DOT+4%22+filetype%3Abitmap&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1200",
+      "candidates": []
+    }
+  ]
+}

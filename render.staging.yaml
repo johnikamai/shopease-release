@@ -1,0 +1,282 @@
+# REVIEW ONLY. New staging resources; requires Render Scale/Enterprise web ingress rules.
+# Deny all public ingress and keep maintenance on until separately approved tester IP rules are configured.
+services:
+- type: pserv
+  name: shopease-stage-discovery
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./discovery-server/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  numInstances: 1
+- type: web
+  name: shopease-stage-gateway
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./api-gateway/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-gateway
+      type: web
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: CORS_ALLOWED_ORIGINS
+    fromService:
+      name: shopease-stage-auth
+      type: pserv
+      envVarKey: CORS_ALLOWED_ORIGINS
+  healthCheckPath: /actuator/health
+  maintenanceMode:
+    enabled: true
+  numInstances: 1
+  ipAllowList: []
+- type: pserv
+  name: shopease-stage-auth
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./services/auth-service/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-auth
+      type: pserv
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: DB_NAME
+    value: shopease_auth
+  - key: DB_USERNAME
+    sync: false
+  - key: DB_HOST
+    sync: false
+  - key: DB_PASSWORD
+    sync: false
+  - key: CORS_ALLOWED_ORIGINS
+    sync: false
+  - key: JWT_SECRET
+    sync: false
+  - key: BREVO_API_KEY
+    sync: false
+  - key: BREVO_SENDER_EMAIL
+    sync: false
+  - key: BREVO_SENDER_NAME
+    value: ShopEase
+  numInstances: 1
+- type: pserv
+  name: shopease-stage-product
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./services/product-service/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-product
+      type: pserv
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: DB_NAME
+    value: shopease_product
+  - key: DB_USERNAME
+    sync: false
+  - key: DB_HOST
+    sync: false
+  - key: DB_PASSWORD
+    sync: false
+  numInstances: 1
+- type: pserv
+  name: shopease-stage-order
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./services/order-service/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-order
+      type: pserv
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: DB_NAME
+    value: shopease_order
+  - key: DB_USERNAME
+    sync: false
+  - key: DB_HOST
+    sync: false
+  - key: DB_PASSWORD
+    sync: false
+  numInstances: 1
+- type: pserv
+  name: shopease-stage-payment
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./services/payment-service/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-payment
+      type: pserv
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: DB_NAME
+    value: shopease_payment
+  - key: DB_USERNAME
+    sync: false
+  - key: DB_HOST
+    sync: false
+  - key: DB_PASSWORD
+    sync: false
+  numInstances: 1
+- type: pserv
+  name: shopease-stage-notification
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./services/notification-service/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-notification
+      type: pserv
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: DB_NAME
+    value: shopease_notification
+  - key: DB_USERNAME
+    sync: false
+  - key: DB_HOST
+    sync: false
+  - key: DB_PASSWORD
+    sync: false
+  - key: BREVO_API_KEY
+    fromService:
+      name: shopease-stage-auth
+      type: pserv
+      envVarKey: BREVO_API_KEY
+  - key: BREVO_SENDER_EMAIL
+    fromService:
+      name: shopease-stage-auth
+      type: pserv
+      envVarKey: BREVO_SENDER_EMAIL
+  - key: BREVO_SENDER_NAME
+    fromService:
+      name: shopease-stage-auth
+      type: pserv
+      envVarKey: BREVO_SENDER_NAME
+  numInstances: 1
+- type: pserv
+  name: shopease-stage-recommendation
+  runtime: docker
+  branch: codex/clean-publication-20261103
+  region: singapore
+  plan: 1c-2g
+  dockerfilePath: ./services/recommendation-service/Dockerfile
+  dockerContext: .
+  autoDeployTrigger: 'off'
+  envVars:
+  - fromGroup: shopease-stage-managed-runtime
+  - key: SERVICE_HOST
+    fromService:
+      name: shopease-stage-recommendation
+      type: pserv
+      property: host
+  - key: DISCOVERY_HOST
+    fromService:
+      name: shopease-stage-discovery
+      type: pserv
+      property: host
+  - key: DB_NAME
+    value: shopease_recommendation
+  - key: DB_USERNAME
+    sync: false
+  - key: DB_HOST
+    sync: false
+  - key: DB_PASSWORD
+    sync: false
+  numInstances: 1
+envVarGroups:
+- name: shopease-stage-managed-runtime
+  envVars:
+  - key: SPRING_PROFILES_ACTIVE
+    value: render
+  - key: PORT
+    value: '10000'
+  - key: DISCOVERY_PORT
+    value: '10000'
+  - key: DB_PORT
+    value: '3306'
+  - key: DB_SSL_MODE
+    value: VERIFY_IDENTITY
+  - key: DEMO_PAYMENTS
+    value: 'false'
+  - key: SERVICE_INTERNAL_KEY
+    generateValue: true
+  - key: NOTIFICATION_DELIVERY_ENABLED
+    value: 'false'
+previews:
+  generation: 'off'

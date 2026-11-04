@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1237,
+    "originalUrl": "/products/off-chocapic.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-chocapic.webp",
+    "sha256": "4e863008885dc72c0dcbed0fe78d229eb4c0c0b2218d9465ac49dac00a2edd6d"
+  },
+  {
+    "id": 1238,
+    "originalUrl": "/products/off-nestle-chocapic-bio-c-r-ales-boite-de-375g.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-nestle-chocapic-bio-c-r-ales-boite-de-375g.webp",
+    "sha256": "887fb20f1452efe82ed9dba581b4206c49c6aac201426b64ca10fe371a74ef0e"
+  },
+  {
+    "id": 1239,
+    "originalUrl": "/products/off-ricore-original-caf-chicor-e-bo-te-100g.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-ricore-original-caf-chicor-e-bo-te-100g.webp",
+    "sha256": "16a5f1595155bee03178d5e91be605286db218344813f3ce60544f20491ae5dc"
+  },
+  {
+    "id": 1240,
+    "originalUrl": "/products/off-nestl-dessert-noir.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-nestl-dessert-noir.webp",
+    "sha256": "92fe38a338c07c7bab6d2fd6207ba21bf467b8f8562425270d66277145f5f3c8"
+  },
+  {
+    "id": 1241,
+    "originalUrl": "/products/off-chicor-e-caf-ricor-l-original-bo-te-de-260g.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-chicor-e-caf-ricor-l-original-bo-te-de-260g.webp",
+    "sha256": "369186ca735f500ddc52c93cd4eac4d1534117e1bda289de140de0e1dd039e6c"
+  },
+  {
+    "id": 1242,
+    "originalUrl": "/products/off-ar-me-maggi.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-ar-me-maggi.webp",
+    "sha256": "863369f5796e65da4a008ca763cdaff91e71d731d2f247d3dcc492249c0a90b9"
+  },
+  {
+    "id": 1244,
+    "originalUrl": "/products/off-dairy-milk.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-dairy-milk.webp",
+    "sha256": "24f8525eac116ba91bc2c49909f112daf9f89b7bd2e4b0f63361e3c1b596a3c8"
+  },
+  {
+    "id": 1245,
+    "originalUrl": "/products/off-hot-chocolate-powder.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-hot-chocolate-powder.webp",
+    "sha256": "f7b92af083b197a48dc60be1fb880d8625acc206cb558df3d355cbd15540ac90"
+  },
+  {
+    "id": 1246,
+    "originalUrl": "/products/off-dark-chocolate.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-dark-chocolate.webp",
+    "sha256": "ee191b4f5889fd21fbe31f4c510608c9029ccaaf6725019aa7cbff94a03c8ef3"
+  },
+  {
+    "id": 1248,
+    "originalUrl": "/products/off-bournville-cocoa.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-bournville-cocoa.webp",
+    "sha256": "c73b0cfe0df43b8b57bbf27f5c9776cb3d288410cab5a7ac99c90206f8680191"
+  },
+  {
+    "id": 1249,
+    "originalUrl": "/products/off-corn-flakes.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-corn-flakes.webp",
+    "sha256": "5ac958c43c5a3783ccdbadf6736d36665cfc82b47ce796c3711bc986c968c865"
+  },
+  {
+    "id": 1250,
+    "originalUrl": "/products/off-098381-pringles-paprika.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-098381-pringles-paprika.webp",
+    "sha256": "c30de802ceef17cc42aae55e11f2e8523b8956f77412b1ccd88ea356fa1dfe85"
+  },
+  {
+    "id": 1251,
+    "originalUrl": "/products/off-m-sli-tresor-choco-nut.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-m-sli-tresor-choco-nut.webp",
+    "sha256": "781a6216d9713dd5eccf97472a406c7010967dbbea7b2d1bbd1f7d4f3cfe0250"
+  },
+  {
+    "id": 1252,
+    "originalUrl": "/products/off-cereales-special-k-original.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-cereales-special-k-original.webp",
+    "sha256": "3d987239e87c252261555e526d8efa4df3f9103e585065b65f546853a9e3047e"
+  },
+  {
+    "id": 1253,
+    "originalUrl": "/products/off-c-r-ales-extra-p-pites-chocolat-noisettes.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-c-r-ales-extra-p-pites-chocolat-noisettes.webp",
+    "sha256": "08e56770958726dd89aa9b7ec4e8adcad2bcc7d1be73f35b0dba57935a48afc8"
+  },
+  {
+    "id": 1254,
+    "originalUrl": "/products/off-c-r-ales-miel-pops.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-c-r-ales-miel-pops.webp",
+    "sha256": "65c7f4785148458970450ffa3f03bfdbb2e477e0283625b4c9f6e5393547d182"
+  },
+  {
+    "id": 1255,
+    "originalUrl": "/products/off-c-r-ales-all-bran-kellogg-s-fibre-plus.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-c-r-ales-all-bran-kellogg-s-fibre-plus.webp",
+    "sha256": "48907ca6cc1609883cbd13207157c353690ab89cdd9f54d4069b800283d34494"
+  },
+  {
+    "id": 1256,
+    "originalUrl": "/products/off-tr-sor-chocolat-au-lait.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-tr-sor-chocolat-au-lait.webp",
+    "sha256": "2cad0be66e74f2b6e3b9a2b507fde93f93331c6589a1baf4864e2a4abf9324ea"
+  },
+  {
+    "id": 1257,
+    "originalUrl": "/products/off-the-vert-nature-gunpowder.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-the-vert-nature-gunpowder.webp",
+    "sha256": "34b5a6050d0c233f88bda3dfca99a5d5d260de5c9f5a2fcc4562bf70f272831c"
+  },
+  {
+    "id": 1258,
+    "originalUrl": "/products/off-th-earl-grey.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-th-earl-grey.webp",
+    "sha256": "1750a164b6474695244009dba354f04b9258ecc410fc366a366799a7a66e847a"
+  },
+  {
+    "id": 1259,
+    "originalUrl": "/products/off-th-earl-grey-coffret.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-th-earl-grey-coffret.webp",
+    "sha256": "c78268f0d7ba847788813c526ed046e7d61a42fded4d28b595460b11fc2b4040"
+  },
+  {
+    "id": 1260,
+    "originalUrl": "/products/off-russian-earl-grey.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-russian-earl-grey.webp",
+    "sha256": "c59aa71db88646debc0a4b7e94192517fa696e4490c1c057212484b1cc868b30"
+  },
+  {
+    "id": 1262,
+    "originalUrl": "/products/off-th-vert-saveur-citron-25-sachets-de-2-g.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-th-vert-saveur-citron-25-sachets-de-2-g.webp",
+    "sha256": "c14ce31862cedcc7b2e202839851658027eb9aafa35ded8bb8326414c0f7474f"
+  },
+  {
+    "id": 1263,
+    "originalUrl": "/products/off-twinning-th-vert-menthe.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-twinning-th-vert-menthe.webp",
+    "sha256": "a3ff9f425b86300fa9dba92bbc1318ec2b029b110366de7d924ab27885e396ca"
+  },
+  {
+    "id": 1264,
+    "originalUrl": "/products/off-th-vert.webp",
+    "archivedPath": "tools/image-audit/superseded-package-assets/off-th-vert.webp",
+    "sha256": "d63e7a1f35235059ea082f5bd9c3847a971df9708c44778fd074df937cee89fa"
+  }
+]

@@ -1,0 +1,21 @@
+.git
+.local
+.codex
+.agents
+.aws
+frontend
+tools/image-audit/retired-assets
+tools/image-audit/superseded-package-assets
+tools/image-audit/quality-superseded-assets
+tools/image-audit/rights-held-assets
+**/node_modules
+**/target
+**/.env
+**/.env.*
+**/*credentials*.properties
+**/*.log
+**/*.sql
+!deploy/mysql/*.sh
+
+# Retired standalone UI and unapproved legacy photographs must never enter release builds.
+backend/src/main/resources/static

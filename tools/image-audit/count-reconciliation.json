@@ -1,0 +1,19 @@
+{
+  "originalStored": 1317,
+  "alreadyHiddenFixtures": 95,
+  "originalVisible": 1222,
+  "initialNewlyHidden": 1193,
+  "initialVerifiedVisible": 29,
+  "reported124Equals": {
+    "reviewedVisible": 29,
+    "alreadyHiddenFixtures": 95
+  },
+  "firstRecoveryAdded": 8,
+  "firstRecoveryVisible": 37,
+  "latestRecoveryAdded": 4,
+  "currentVisible": 41,
+  "currentHidden": 1276,
+  "currentlyHeldCandidates": 443,
+  "generatedOrFictionalHidden": 738,
+  "evidence": "Saved pre-cleanup snapshot has 1,222 visible / 95 hidden; the first recovery baseline has 29 visible. No surviving record establishes 124 as a Gateway-visible count. 124 is total rows minus newly hidden rows, which includes the already-hidden fixtures."
+}

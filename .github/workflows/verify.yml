@@ -1,0 +1,52 @@
+name: Verify ShopEase (no deployment)
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [feature/microservices-migration]
+permissions:
+  contents: read
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run lint
+      - run: npm run check:i18n
+      - name: Verify stateful test isolation guards
+        working-directory: .
+        run: node --test tools/tests/test-environment.test.cjs
+      - name: Verify production startup rejects unsafe configuration
+        working-directory: .
+        run: python tools/deployment/test-production-entrypoint.py
+      - run: npm run build
+        env:
+          VITE_API_BASE_URL: https://gateway.example.com/api
+  java:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test dependency audit guards
+        run: python -m unittest discover -s tools/security -p 'test_*.py'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Test and package all owners and infrastructure with isolated H2 fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          for module in services/service-common services/auth-service services/product-service services/order-service services/payment-service services/notification-service services/recommendation-service discovery-server api-gateway backend; do
+            mvn -B -f "$module/pom.xml" install
+          done

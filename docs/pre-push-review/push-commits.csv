@@ -1,0 +1,6 @@
+commit,committedAt,subject,alreadyOnTargetRemoteBranch
+16d9dce5561410be9810075cd2b82ae72297d92b,2026-10-29T15:00:40+05:30,Fix catalogue lifecycle and ground smart shopping explanations,False
+8876bb145afec6dc9501f9c1e6557abaecf8440d,2026-10-29T15:01:30+05:30,Repair product imagery and polish responsive shopping workflows,False
+525a051e4b7fc6e0a4dcf607fa06dc19f09647d4,2026-10-29T15:03:50+05:30,Document final acceptance and prepare guarded deployment verification,False
+0e8c0385bf3629a8f06088a2bd9fe28d0b2e11bc,2026-11-01T19:07:34+05:30,feat: complete ShopEase microservices integration and release fixes,False
+88159682bb7b11a3312c423fea5d6b590f1679bf,2026-11-01T19:12:48+05:30,docs: finalize ShopEase architecture and release documentation,False

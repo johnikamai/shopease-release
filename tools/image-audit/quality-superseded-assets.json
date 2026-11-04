@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1259,
+    "originalUrl": "/catalog-verified/1259.webp",
+    "archivedPath": "tools/image-audit/quality-superseded-assets/1259.webp",
+    "sha256": "c27cc3f955c918569f034c471bfc0f98f95ef87b8c5d5dfe2f2aac312010bc7d",
+    "source": "https://world.openfoodfacts.org/product/5055953902494",
+    "creator": "Open Food Facts — uploaded by kiliweb",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": 1263,
+    "originalUrl": "/catalog-verified/1263.webp",
+    "archivedPath": "tools/image-audit/quality-superseded-assets/1263.webp",
+    "sha256": "33a808dcdbd9fb7bf096a97d5d311b7a95c66f8c0953502ca8bb35928cfa5f1b",
+    "source": "https://world.openfoodfacts.org/product/5055953900117",
+    "creator": "Open Food Facts — uploaded by kiliweb",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+]

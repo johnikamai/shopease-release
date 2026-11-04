@@ -1,0 +1,6638 @@
+{
+  "date": "2026-10-31",
+  "complete": true,
+  "source": "https://api.osv.dev/v1/",
+  "baselineMatches": 167,
+  "remainingMatches": 3,
+  "removedMatches": 164,
+  "newMatches": 0,
+  "suppressionCount": 0,
+  "scope": "Maven application/test trees; official Spring supplemental findings are separately listed in docs/JAVA_SECURITY_UPDATE.md",
+  "advisories": [
+    {
+      "id": "GHSA-23hv-mwm6-g8jf",
+      "aliases": [
+        "BIT-tomcat-2025-55668",
+        "CVE-2025-55668"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-23hv-mwm6-g8jf"
+    },
+    {
+      "id": "GHSA-25qh-j22f-pwp8",
+      "aliases": [
+        "CVE-2025-11226"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.11",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.12",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-25qh-j22f-pwp8"
+    },
+    {
+      "id": "GHSA-25xr-qj8w-c4vf",
+      "aliases": [
+        "BIT-tomcat-2025-53506",
+        "CVE-2025-53506"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-25xr-qj8w-c4vf"
+    },
+    {
+      "id": "GHSA-27hp-xhwr-wr2m",
+      "aliases": [
+        "BIT-tomcat-2024-56337",
+        "CVE-2024-56337"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-27hp-xhwr-wr2m"
+    },
+    {
+      "id": "GHSA-27j2-h3m2-8237",
+      "aliases": [
+        "CVE-2026-84939"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.freemarker:freemarker",
+          "version": "2.3.33",
+          "modules": {
+            "discovery-server": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-27j2-h3m2-8237"
+    },
+    {
+      "id": "GHSA-293q-567p-wmwq",
+      "aliases": [
+        "CVE-2026-47838"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-web",
+          "version": "6.3.4",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.security:spring-security-web",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-293q-567p-wmwq"
+    },
+    {
+      "id": "GHSA-389x-839f-4rhx",
+      "aliases": [
+        "CVE-2025-25193"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-common",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-389x-839f-4rhx"
+    },
+    {
+      "id": "GHSA-38f8-5428-x5cv",
+      "aliases": [
+        "CVE-2026-42585"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-38f8-5428-x5cv"
+    },
+    {
+      "id": "GHSA-3chg-m5w7-qfv5",
+      "aliases": [
+        "CVE-2026-41845"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-3chg-m5w7-qfv5"
+    },
+    {
+      "id": "GHSA-3f7h-mf4q-vrm4",
+      "aliases": [
+        "CVE-2022-40152"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.woodstox:woodstox-core",
+          "version": "6.2.1",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-3f7h-mf4q-vrm4"
+    },
+    {
+      "id": "GHSA-3p2h-wqq4-wf4h",
+      "aliases": [
+        "BIT-tomcat-2025-31650",
+        "CVE-2025-31650"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-3p2h-wqq4-wf4h"
+    },
+    {
+      "id": "GHSA-3p8m-j85q-pgmj",
+      "aliases": [
+        "CVE-2025-58057"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-3p8m-j85q-pgmj"
+    },
+    {
+      "id": "GHSA-3pjw-73gf-8qr5",
+      "aliases": [
+        "CVE-2026-59888"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-3pjw-73gf-8qr5"
+    },
+    {
+      "id": "GHSA-3qp7-7mw8-wx86",
+      "aliases": [
+        "CVE-2026-44249"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-handler",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-3qp7-7mw8-wx86"
+    },
+    {
+      "id": "GHSA-42wg-hm62-jcwg",
+      "aliases": [
+        "BIT-tomcat-2025-49124",
+        "CVE-2025-49124"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-42wg-hm62-jcwg"
+    },
+    {
+      "id": "GHSA-45q3-82m4-75jr",
+      "aliases": [
+        "CVE-2026-42578"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-handler-proxy",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-45q3-82m4-75jr"
+    },
+    {
+      "id": "GHSA-4773-3jfm-qmx3",
+      "aliases": [
+        "CVE-2026-22737"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-4773-3jfm-qmx3"
+    },
+    {
+      "id": "GHSA-4g8c-wm8x-jfhw",
+      "aliases": [
+        "CVE-2025-24970"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-handler",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-4g8c-wm8x-jfhw"
+    },
+    {
+      "id": "GHSA-4hfh-6x8g-gwpp",
+      "aliases": [
+        "CVE-2026-41839"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-4hfh-6x8g-gwpp"
+    },
+    {
+      "id": "GHSA-4mp9-239f-g9hg",
+      "aliases": [
+        "CVE-2026-59898"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-4mp9-239f-g9hg"
+    },
+    {
+      "id": "GHSA-4q2v-9p7v-3v22",
+      "aliases": [
+        "CVE-2025-22227"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.projectreactor.netty:reactor-netty-http",
+          "version": "1.1.23",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-4q2v-9p7v-3v22"
+    },
+    {
+      "id": "GHSA-4wp7-92pw-q264",
+      "aliases": [
+        "CVE-2025-22233"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-context",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-context",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-4wp7-92pw-q264"
+    },
+    {
+      "id": "GHSA-558v-64gr-wgg4",
+      "aliases": [
+        "CVE-2026-59901"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-558v-64gr-wgg4"
+    },
+    {
+      "id": "GHSA-563q-j3cm-6jxm",
+      "aliases": [
+        "CVE-2026-50560"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-563q-j3cm-6jxm"
+    },
+    {
+      "id": "GHSA-563x-q5rq-57qp",
+      "aliases": [
+        "BIT-tomcat-2026-24880",
+        "CVE-2026-24880"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-563x-q5rq-57qp"
+    },
+    {
+      "id": "GHSA-574f-3g2m-x479",
+      "aliases": [
+        "CVE-2025-14813"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "version": "1.78",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-574f-3g2m-x479"
+    },
+    {
+      "id": "GHSA-57rv-r2g8-2cj3",
+      "aliases": [
+        "CVE-2026-42584"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-57rv-r2g8-2cj3"
+    },
+    {
+      "id": "GHSA-5843-p793-ghmm",
+      "aliases": [
+        "CVE-2026-22740"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5843-p793-ghmm"
+    },
+    {
+      "id": "GHSA-5gvw-p9qm-jgwh",
+      "aliases": [
+        "CVE-2026-59889"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5gvw-p9qm-jgwh"
+    },
+    {
+      "id": "GHSA-5j33-cvvr-w245",
+      "aliases": [
+        "BIT-tomcat-2024-50379",
+        "CVE-2024-50379"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5j33-cvvr-w245"
+    },
+    {
+      "id": "GHSA-5jmj-h7xm-6q6v",
+      "aliases": [
+        "CVE-2026-54515"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5jmj-h7xm-6q6v"
+    },
+    {
+      "id": "GHSA-5m4m-73w9-8433",
+      "aliases": [
+        "CVE-2026-41721"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.data:spring-data-commons",
+          "version": "3.3.5",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.data:spring-data-commons",
+          "version": "3.4.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5m4m-73w9-8433"
+    },
+    {
+      "id": "GHSA-5m62-pw8w-7w9f",
+      "aliases": [
+        "BIT-tomcat-2026-43515",
+        "CVE-2026-43515"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5m62-pw8w-7w9f"
+    },
+    {
+      "id": "GHSA-5mp6-jrq3-r938",
+      "aliases": [
+        "BIT-tomcat-2026-43513",
+        "CVE-2026-43513"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5mp6-jrq3-r938"
+    },
+    {
+      "id": "GHSA-5pvg-856g-cp85",
+      "aliases": [
+        "CVE-2026-47691"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-resolver-dns",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5pvg-856g-cp85"
+    },
+    {
+      "id": "GHSA-5vpf-xvv7-c8vh",
+      "aliases": [
+        "CVE-2026-41711"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.data:spring-data-commons",
+          "version": "3.3.5",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.data:spring-data-commons",
+          "version": "3.4.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5vpf-xvv7-c8vh"
+    },
+    {
+      "id": "GHSA-5x3r-wrvg-rp6q",
+      "aliases": [
+        "CVE-2026-47244"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-5x3r-wrvg-rp6q"
+    },
+    {
+      "id": "GHSA-659m-px2c-25wj",
+      "aliases": [
+        "CVE-2026-41848"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-core",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-core",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-659m-px2c-25wj"
+    },
+    {
+      "id": "GHSA-676x-f7gg-47vc",
+      "aliases": [
+        "CVE-2026-45674"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-resolver-dns",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-676x-f7gg-47vc"
+    },
+    {
+      "id": "GHSA-6cqp-g7gg-8hr5",
+      "aliases": [
+        "CVE-2026-56746"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-6cqp-g7gg-8hr5"
+    },
+    {
+      "id": "GHSA-6hcq-hmm3-jj3c",
+      "aliases": [
+        "CVE-2026-22735"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-6hcq-hmm3-jj3c"
+    },
+    {
+      "id": "GHSA-6j2q-c73v-97c5",
+      "aliases": [
+        "CVE-2025-41235"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.cloud:spring-cloud-gateway-server",
+          "version": "4.1.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-6j2q-c73v-97c5"
+    },
+    {
+      "id": "GHSA-6jqx-86gh-f27w",
+      "aliases": [
+        "CVE-2026-55831"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-6jqx-86gh-f27w"
+    },
+    {
+      "id": "GHSA-6p4f-wcwh-5vvm",
+      "aliases": [
+        "CVE-2026-22745"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-6p4f-wcwh-5vvm"
+    },
+    {
+      "id": "GHSA-6r3c-xf4w-jxjm",
+      "aliases": [
+        "CVE-2025-41234"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-web",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-web",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-6r3c-xf4w-jxjm"
+    },
+    {
+      "id": "GHSA-6v67-2wr5-gvf4",
+      "aliases": [
+        "CVE-2024-12801"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.11",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.12",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-6v67-2wr5-gvf4"
+    },
+    {
+      "id": "GHSA-72hv-8253-57qq",
+      "aliases": [
+        "CVE-2026-18401"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-72hv-8253-57qq"
+    },
+    {
+      "id": "GHSA-72pg-x5f8-j25j",
+      "aliases": [
+        "CVE-2026-41843"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-72pg-x5f8-j25j"
+    },
+    {
+      "id": "GHSA-78wr-2p64-hpwj",
+      "aliases": [
+        "CVE-2024-47554"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "commons-io:commons-io",
+          "version": "2.11.0",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-78wr-2p64-hpwj"
+    },
+    {
+      "id": "GHSA-7hhh-6rmp-j9qf",
+      "aliases": [
+        "CVE-2026-89425"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-7hhh-6rmp-j9qf"
+    },
+    {
+      "id": "GHSA-7m2p-62gw-p8qq",
+      "aliases": [
+        "CVE-2026-41854"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-web",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-7m2p-62gw-p8qq"
+    },
+    {
+      "id": "GHSA-7p63-w6x9-6gr7",
+      "aliases": [
+        "CVE-2025-12383"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.glassfish.jersey.core:jersey-client",
+          "version": "3.1.9",
+          "modules": {
+            "discovery-server": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-7p63-w6x9-6gr7"
+    },
+    {
+      "id": "GHSA-7r82-7xv7-xcpj",
+      "aliases": [
+        "CVE-2020-13956"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.httpcomponents:httpclient",
+          "version": "4.5.3",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-7r82-7xv7-xcpj"
+    },
+    {
+      "id": "GHSA-83f7-v6px-pp3h",
+      "aliases": [
+        "CVE-2026-41840"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-83f7-v6px-pp3h"
+    },
+    {
+      "id": "GHSA-83qj-6fr2-vhqg",
+      "aliases": [
+        "BIT-tomcat-2025-24813",
+        "CVE-2025-24813"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-83qj-6fr2-vhqg"
+    },
+    {
+      "id": "GHSA-84h7-rjj3-6jx4",
+      "aliases": [
+        "CVE-2025-67735"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-84h7-rjj3-6jx4"
+    },
+    {
+      "id": "GHSA-88fw-v6x4-3f58",
+      "aliases": [
+        "CVE-2026-41695"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.data:spring-data-commons",
+          "version": "3.4.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-88fw-v6x4-3f58"
+    },
+    {
+      "id": "GHSA-8c42-7qj2-3j46",
+      "aliases": [
+        "CVE-2026-59903"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-8c42-7qj2-3j46"
+    },
+    {
+      "id": "GHSA-8v5q-rhf3-jphm",
+      "aliases": [
+        "CVE-2025-41248"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-core",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-8v5q-rhf3-jphm"
+    },
+    {
+      "id": "GHSA-93wv-jw9v-4972",
+      "aliases": [
+        "CVE-2026-56819"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-93wv-jw9v-4972"
+    },
+    {
+      "id": "GHSA-957g-f97v-vppc",
+      "aliases": [
+        "CVE-2026-41846"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-957g-f97v-vppc"
+    },
+    {
+      "id": "GHSA-9f52-rjqv-25qv",
+      "aliases": [
+        "CVE-2026-41852"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-expression",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-expression",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-9f52-rjqv-25qv"
+    },
+    {
+      "id": "GHSA-9fw2-h3hf-293r",
+      "aliases": [
+        "CVE-2026-41716"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.data:spring-data-commons",
+          "version": "3.3.5",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.data:spring-data-commons",
+          "version": "3.4.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-9fw2-h3hf-293r"
+    },
+    {
+      "id": "GHSA-9m3c-qcxr-9x87",
+      "aliases": [
+        "BIT-tomcat-2026-25854",
+        "CVE-2026-25854"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-9m3c-qcxr-9x87"
+    },
+    {
+      "id": "GHSA-9m89-8frq-c98c",
+      "aliases": [
+        "BIT-tomcat-2026-43514",
+        "CVE-2026-43514"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-9m89-8frq-c98c"
+    },
+    {
+      "id": "GHSA-9pp5-9c7g-4r83",
+      "aliases": [
+        "CVE-2025-41232"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-core",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-9pp5-9c7g-4r83"
+    },
+    {
+      "id": "GHSA-9pwp-9qqc-pr26",
+      "aliases": [
+        "CVE-2026-8763"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "version": "1.78",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-9pwp-9qqc-pr26"
+    },
+    {
+      "id": "GHSA-9qf2-26p9-2q2q",
+      "aliases": [
+        "CVE-2026-47892"
+      ],
+      "status": "pending-version-match",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.2.19",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "url": "https://osv.dev/vulnerability/GHSA-9qf2-26p9-2q2q"
+    },
+    {
+      "id": "GHSA-9xv2-5v5q-p794",
+      "aliases": [
+        "BIT-tomcat-2026-65905",
+        "CVE-2026-65905"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-9xv2-5v5q-p794"
+    },
+    {
+      "id": "GHSA-c2gf-v879-257j",
+      "aliases": [
+        "CVE-2026-48043"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-c2gf-v879-257j"
+    },
+    {
+      "id": "GHSA-c3fc-8qff-9hwx",
+      "aliases": [
+        "CVE-2026-0636"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "version": "1.78",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-c3fc-8qff-9hwx"
+    },
+    {
+      "id": "GHSA-c4c3-7fpv-j4q5",
+      "aliases": [
+        "CVE-2026-75595"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-handler",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-c4c3-7fpv-j4q5"
+    },
+    {
+      "id": "GHSA-c653-97m9-rcg9",
+      "aliases": [
+        "CVE-2026-50010"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-handler",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-c653-97m9-rcg9"
+    },
+    {
+      "id": "GHSA-c69g-56f8-xwqj",
+      "aliases": [
+        "CVE-2026-59900"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-c69g-56f8-xwqj"
+    },
+    {
+      "id": "GHSA-chfm-68vv-pvw5",
+      "aliases": [
+        "CVE-2024-31573"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.xmlunit:xmlunit-core",
+          "version": "2.9.1",
+          "modules": {
+            "auth-service": [
+              "test"
+            ],
+            "notification-service": [
+              "test"
+            ],
+            "order-service": [
+              "test"
+            ],
+            "payment-service": [
+              "test"
+            ],
+            "product-service": [
+              "test"
+            ],
+            "recommendation-service": [
+              "test"
+            ],
+            "service-common": [
+              "test"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-chfm-68vv-pvw5"
+    },
+    {
+      "id": "GHSA-cjpg-rgq5-fr37",
+      "aliases": [
+        "CVE-2026-41853"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-cjpg-rgq5-fr37"
+    },
+    {
+      "id": "GHSA-cm33-6792-r9fm",
+      "aliases": [
+        "CVE-2026-42579"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-dns",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-cm33-6792-r9fm"
+    },
+    {
+      "id": "GHSA-cxp5-3px4-pw24",
+      "aliases": [
+        "CVE-2026-91777"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-cxp5-3px4-pw24"
+    },
+    {
+      "id": "GHSA-f6hv-jmp6-3vwv",
+      "aliases": [
+        "CVE-2026-42587"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-f6hv-jmp6-3vwv"
+    },
+    {
+      "id": "GHSA-fccg-mwvh-qqg4",
+      "aliases": [
+        "CVE-2026-75596"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-handler",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-fccg-mwvh-qqg4"
+    },
+    {
+      "id": "GHSA-ff77-26x5-69cr",
+      "aliases": [
+        "BIT-tomcat-2025-31651",
+        "CVE-2025-31651"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-ff77-26x5-69cr"
+    },
+    {
+      "id": "GHSA-fghv-69vj-qj49",
+      "aliases": [
+        "CVE-2025-58056"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-fghv-69vj-qj49"
+    },
+    {
+      "id": "GHSA-fpj8-gq4v-p354",
+      "aliases": [
+        "BIT-tomcat-2025-66614",
+        "CVE-2025-66614"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-fpj8-gq4v-p354"
+    },
+    {
+      "id": "GHSA-fv25-8xcx-gqjc",
+      "aliases": [
+        "BIT-tomcat-2026-42498",
+        "CVE-2026-42498"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-fv25-8xcx-gqjc"
+    },
+    {
+      "id": "GHSA-fwxx-wv44-7qfg",
+      "aliases": [
+        "CVE-2025-41253"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.cloud:spring-cloud-gateway-server",
+          "version": "4.1.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-fwxx-wv44-7qfg"
+    },
+    {
+      "id": "GHSA-g3pr-3p32-fp23",
+      "aliases": [
+        "CVE-2026-40984"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.micrometer:micrometer-core",
+          "version": "1.13.6",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-g3pr-3p32-fp23"
+    },
+    {
+      "id": "GHSA-gcjf-9mgh-3p7g",
+      "aliases": [
+        "CVE-2026-59921"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-gcjf-9mgh-3p7g"
+    },
+    {
+      "id": "GHSA-gcx9-497g-6cp6",
+      "aliases": [
+        "BIT-tomcat-2026-65182",
+        "CVE-2026-65182"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-gcx9-497g-6cp6"
+    },
+    {
+      "id": "GHSA-ggg2-9786-hwc8",
+      "aliases": [
+        "CVE-2026-41001"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.boot:spring-boot-autoconfigure",
+          "version": "3.3.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.boot:spring-boot-autoconfigure",
+          "version": "3.4.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-ggg2-9786-hwc8"
+    },
+    {
+      "id": "GHSA-gqp3-2cvr-x8m3",
+      "aliases": [
+        "BIT-tomcat-2025-48989",
+        "CVE-2025-48989"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-gqp3-2cvr-x8m3"
+    },
+    {
+      "id": "GHSA-gx5v-xp9w-j4cg",
+      "aliases": [
+        "BIT-tomcat-2026-41284",
+        "CVE-2026-41284"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-gx5v-xp9w-j4cg"
+    },
+    {
+      "id": "GHSA-gx83-3vf8-gh7j",
+      "aliases": [
+        "CVE-2026-83557"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-gx83-3vf8-gh7j"
+    },
+    {
+      "id": "GHSA-h2fw-rfh5-95r3",
+      "aliases": [
+        "BIT-tomcat-2025-46701",
+        "CVE-2025-46701"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-h2fw-rfh5-95r3"
+    },
+    {
+      "id": "GHSA-h3gc-qfqq-6h8f",
+      "aliases": [
+        "BIT-tomcat-2025-48988",
+        "CVE-2025-48988"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-h3gc-qfqq-6h8f"
+    },
+    {
+      "id": "GHSA-h3qp-gqrc-q736",
+      "aliases": [
+        "CVE-2026-41844"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-h3qp-gqrc-q736"
+    },
+    {
+      "id": "GHSA-h3x4-894j-xpx5",
+      "aliases": [
+        "BIT-tomcat-2026-68525",
+        "CVE-2026-68525"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-h3x4-894j-xpx5"
+    },
+    {
+      "id": "GHSA-h6fc-48rj-7qqh",
+      "aliases": [
+        "BIT-tomcat-2026-43512",
+        "CVE-2026-43512"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-h6fc-48rj-7qqh"
+    },
+    {
+      "id": "GHSA-hf6x-8p5f-cgmf",
+      "aliases": [
+        "CVE-2026-54399"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5",
+          "version": "5.2.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-hf6x-8p5f-cgmf"
+    },
+    {
+      "id": "GHSA-hfq9-hggm-c56q",
+      "aliases": [
+        "CVE-2024-47072"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.thoughtworks.xstream:xstream",
+          "version": "1.4.20",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-hfq9-hggm-c56q"
+    },
+    {
+      "id": "GHSA-hgj6-7826-r7m5",
+      "aliases": [
+        "CVE-2026-54514"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-hgj6-7826-r7m5"
+    },
+    {
+      "id": "GHSA-hgrr-935x-pq79",
+      "aliases": [
+        "BIT-tomcat-2025-61795",
+        "CVE-2025-61795"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-hgrr-935x-pq79"
+    },
+    {
+      "id": "GHSA-hh3m-g4qj-4835",
+      "aliases": [
+        "CVE-2025-22223"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-core",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-hh3m-g4qj-4835"
+    },
+    {
+      "id": "GHSA-hjcp-jmpx-g3qm",
+      "aliases": [
+        "CVE-2026-64607"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.httpcomponents.client5:httpclient5",
+          "version": "5.3.1",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-hjcp-jmpx-g3qm"
+    },
+    {
+      "id": "GHSA-hvcg-qmg6-jm4c",
+      "aliases": [
+        "CVE-2026-50020"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-hvcg-qmg6-jm4c"
+    },
+    {
+      "id": "GHSA-j288-q9x7-2f5v",
+      "aliases": [
+        "CVE-2025-48924"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "commons-lang:commons-lang",
+          "version": "2.6",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-j288-q9x7-2f5v"
+    },
+    {
+      "id": "GHSA-j3rv-43j4-c7qm",
+      "aliases": [
+        "CVE-2026-54512"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-j3rv-43j4-c7qm"
+    },
+    {
+      "id": "GHSA-j9f9-w8pj-32f8",
+      "aliases": [
+        "CVE-2026-47890"
+      ],
+      "status": "pending-version-match",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.2.19",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.19",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "backend": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "url": "https://osv.dev/vulnerability/GHSA-j9f9-w8pj-32f8"
+    },
+    {
+      "id": "GHSA-jhq6-gfmj-v8fx",
+      "aliases": [
+        "CVE-2026-10532"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.11",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.12",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-jhq6-gfmj-v8fx"
+    },
+    {
+      "id": "GHSA-jmp9-x22r-554x",
+      "aliases": [
+        "CVE-2025-41249"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-core",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-core",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-jmp9-x22r-554x"
+    },
+    {
+      "id": "GHSA-jppx-w49h-x2qq",
+      "aliases": [
+        "CVE-2026-56745"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-jppx-w49h-x2qq"
+    },
+    {
+      "id": "GHSA-m4cv-j2px-7723",
+      "aliases": [
+        "CVE-2026-42580"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-m4cv-j2px-7723"
+    },
+    {
+      "id": "GHSA-mf92-479x-3373",
+      "aliases": [
+        "CVE-2026-22732"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-web",
+          "version": "6.3.4",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.security:spring-security-web",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mf92-479x-3373"
+    },
+    {
+      "id": "GHSA-mfg7-5gfp-c4w3",
+      "aliases": [
+        "CVE-2026-73508"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-dns",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mfg7-5gfp-c4w3"
+    },
+    {
+      "id": "GHSA-mg83-c7gq-rv5c",
+      "aliases": [
+        "CVE-2025-22228"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-crypto",
+          "version": "6.3.4",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.security:spring-security-crypto",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mg83-c7gq-rv5c"
+    },
+    {
+      "id": "GHSA-mgp5-rv84-w37q",
+      "aliases": [
+        "BIT-tomcat-2026-24734",
+        "CVE-2026-24734"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mgp5-rv84-w37q"
+    },
+    {
+      "id": "GHSA-mgvc-8q2h-5pgc",
+      "aliases": [
+        "CVE-2026-22733"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.boot:spring-boot-starter-actuator",
+          "version": "3.3.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mgvc-8q2h-5pgc"
+    },
+    {
+      "id": "GHSA-mhm7-754m-9p8w",
+      "aliases": [],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mhm7-754m-9p8w"
+    },
+    {
+      "id": "GHSA-mj4r-2hfc-f8p6",
+      "aliases": [
+        "CVE-2026-42583"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mj4r-2hfc-f8p6"
+    },
+    {
+      "id": "GHSA-mq64-j8f9-9gcj",
+      "aliases": [
+        "CVE-2026-41841"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mq64-j8f9-9gcj"
+    },
+    {
+      "id": "GHSA-mvh2-crg5-v77c",
+      "aliases": [
+        "CVE-2026-55833"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-mvh2-crg5-v77c"
+    },
+    {
+      "id": "GHSA-p47f-322f-whfh",
+      "aliases": [
+        "CVE-2026-9828"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.11",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.12",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-p47f-322f-whfh"
+    },
+    {
+      "id": "GHSA-p6pp-m3f8-5c89",
+      "aliases": [
+        "CVE-2026-89407"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-p6pp-m3f8-5c89"
+    },
+    {
+      "id": "GHSA-pc63-qcmh-9cmg",
+      "aliases": [
+        "CVE-2026-47884"
+      ],
+      "status": "pending-version-match",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.19",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "backend": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "url": "https://osv.dev/vulnerability/GHSA-pc63-qcmh-9cmg"
+    },
+    {
+      "id": "GHSA-pq2g-wx69-c263",
+      "aliases": [
+        "CVE-2024-57699"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "net.minidev:json-smart",
+          "version": "2.5.1",
+          "modules": {
+            "auth-service": [
+              "test"
+            ],
+            "backend": [
+              "test"
+            ],
+            "notification-service": [
+              "test"
+            ],
+            "order-service": [
+              "test"
+            ],
+            "payment-service": [
+              "test"
+            ],
+            "product-service": [
+              "test"
+            ],
+            "recommendation-service": [
+              "test"
+            ],
+            "service-common": [
+              "test"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-pq2g-wx69-c263"
+    },
+    {
+      "id": "GHSA-pr98-23f8-jwxv",
+      "aliases": [
+        "CVE-2024-12798"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.11",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.12",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-pr98-23f8-jwxv"
+    },
+    {
+      "id": "GHSA-prj3-ccx8-p6x4",
+      "aliases": [
+        "CVE-2025-55163"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-prj3-ccx8-p6x4"
+    },
+    {
+      "id": "GHSA-pvp8-3xj6-8c6x",
+      "aliases": [
+        "CVE-2025-46392"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "commons-configuration:commons-configuration",
+          "version": "1.10",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-pvp8-3xj6-8c6x"
+    },
+    {
+      "id": "GHSA-pwqr-wmgm-9rr8",
+      "aliases": [
+        "CVE-2026-33870"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-pwqr-wmgm-9rr8"
+    },
+    {
+      "id": "GHSA-q3v6-hm2v-pw99",
+      "aliases": [
+        "CVE-2024-38827"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-core",
+          "version": "6.3.4",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-q3v6-hm2v-pw99"
+    },
+    {
+      "id": "GHSA-q4f6-jm68-57ww",
+      "aliases": [
+        "CVE-2026-59899"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-q4f6-jm68-57ww"
+    },
+    {
+      "id": "GHSA-q4xh-88c3-wmh7",
+      "aliases": [
+        "CVE-2026-68497"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-q4xh-88c3-wmh7"
+    },
+    {
+      "id": "GHSA-qp49-qgx5-5m26",
+      "aliases": [
+        "CVE-2026-13506"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "version": "1.78",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-qp49-qgx5-5m26"
+    },
+    {
+      "id": "GHSA-qqpg-mvqg-649v",
+      "aliases": [
+        "CVE-2026-1225"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.11",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "ch.qos.logback:logback-core",
+          "version": "1.5.12",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-qqpg-mvqg-649v"
+    },
+    {
+      "id": "GHSA-qv9r-c865-cp47",
+      "aliases": [
+        "CVE-2026-49844"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.23.1",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.24.3",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-qv9r-c865-cp47"
+    },
+    {
+      "id": "GHSA-r29c-68gh-xp6x",
+      "aliases": [
+        "BIT-tomcat-2026-41293",
+        "CVE-2026-41293"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-r29c-68gh-xp6x"
+    },
+    {
+      "id": "GHSA-r5w3-xv2f-j59q",
+      "aliases": [
+        "CVE-2026-41850"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-expression",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-expression",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-r5w3-xv2f-j59q"
+    },
+    {
+      "id": "GHSA-r7wm-3cxj-wff9",
+      "aliases": [
+        "CVE-2026-68494"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-r7wm-3cxj-wff9"
+    },
+    {
+      "id": "GHSA-r936-gwx5-v52f",
+      "aliases": [
+        "CVE-2025-41242"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-r936-gwx5-v52f"
+    },
+    {
+      "id": "GHSA-rc42-6c7j-7h5r",
+      "aliases": [
+        "CVE-2025-22235"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.boot:spring-boot",
+          "version": "3.3.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.boot:spring-boot",
+          "version": "3.4.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-rc42-6c7j-7h5r"
+    },
+    {
+      "id": "GHSA-rmj7-2vxq-3g9f",
+      "aliases": [
+        "CVE-2026-54513"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-rmj7-2vxq-3g9f"
+    },
+    {
+      "id": "GHSA-rqfh-9r24-8c9r",
+      "aliases": [
+        "CVE-2026-24400"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.assertj:assertj-core",
+          "version": "3.25.3",
+          "modules": {
+            "auth-service": [
+              "test"
+            ],
+            "notification-service": [
+              "test"
+            ],
+            "order-service": [
+              "test"
+            ],
+            "payment-service": [
+              "test"
+            ],
+            "product-service": [
+              "test"
+            ],
+            "recommendation-service": [
+              "test"
+            ],
+            "service-common": [
+              "test"
+            ]
+          }
+        },
+        {
+          "name": "org.assertj:assertj-core",
+          "version": "3.26.3",
+          "modules": {
+            "backend": [
+              "test"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-rqfh-9r24-8c9r"
+    },
+    {
+      "id": "GHSA-rv64-5gf8-9qq8",
+      "aliases": [
+        "BIT-tomcat-2026-34483",
+        "CVE-2026-34483"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-rv64-5gf8-9qq8"
+    },
+    {
+      "id": "GHSA-v3jc-474w-2wm6",
+      "aliases": [
+        "CVE-2026-54428"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5-h2",
+          "version": "5.2.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-v3jc-474w-2wm6"
+    },
+    {
+      "id": "GHSA-v8h7-rr48-vmmv",
+      "aliases": [
+        "CVE-2026-41417"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-v8h7-rr48-vmmv"
+    },
+    {
+      "id": "GHSA-vfww-5hm6-hx2j",
+      "aliases": [
+        "BIT-tomcat-2025-55754",
+        "CVE-2025-55754"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-vfww-5hm6-hx2j"
+    },
+    {
+      "id": "GHSA-vv7r-c36w-3prj",
+      "aliases": [
+        "CVE-2025-48976"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "commons-fileupload:commons-fileupload",
+          "version": "1.5",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-vv7r-c36w-3prj"
+    },
+    {
+      "id": "GHSA-vvgp-rfg2-7rr6",
+      "aliases": [
+        "CVE-2026-77310"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-vvgp-rfg2-7rr6"
+    },
+    {
+      "id": "GHSA-vxf7-qj7q-83fh",
+      "aliases": [
+        "CVE-2026-22746"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-core",
+          "version": "6.3.4",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.security:spring-security-core",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-vxf7-qj7q-83fh"
+    },
+    {
+      "id": "GHSA-w573-9ffj-6ff9",
+      "aliases": [
+        "CVE-2026-45536"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-transport-native-epoll",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-w573-9ffj-6ff9"
+    },
+    {
+      "id": "GHSA-w9fj-cfpg-grvv",
+      "aliases": [
+        "CVE-2026-33871"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http2",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-w9fj-cfpg-grvv"
+    },
+    {
+      "id": "GHSA-wc4r-xq3c-5cf3",
+      "aliases": [
+        "BIT-tomcat-2025-49125",
+        "CVE-2025-49125"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wc4r-xq3c-5cf3"
+    },
+    {
+      "id": "GHSA-wg35-8jpf-2xv3",
+      "aliases": [
+        "CVE-2026-22741"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wg35-8jpf-2xv3"
+    },
+    {
+      "id": "GHSA-wjgm-6hv5-3cvf",
+      "aliases": [
+        "CVE-2026-19032"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wjgm-6hv5-3cvf"
+    },
+    {
+      "id": "GHSA-wmwf-9ccg-fff5",
+      "aliases": [
+        "BIT-tomcat-2025-55752",
+        "CVE-2025-55752"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wmwf-9ccg-fff5"
+    },
+    {
+      "id": "GHSA-wr62-c79q-cv37",
+      "aliases": [
+        "BIT-tomcat-2025-52520",
+        "CVE-2025-52520"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wr62-c79q-cv37"
+    },
+    {
+      "id": "GHSA-wv8q-qhhj-9h54",
+      "aliases": [
+        "CVE-2026-91776"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.17.2",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.18.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wv8q-qhhj-9h54"
+    },
+    {
+      "id": "GHSA-wwpq-f5c3-7hvx",
+      "aliases": [
+        "CVE-2026-40973"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.boot:spring-boot",
+          "version": "3.3.5",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework.boot:spring-boot",
+          "version": "3.4.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wwpq-f5c3-7hvx"
+    },
+    {
+      "id": "GHSA-wxpp-56q6-5pcg",
+      "aliases": [
+        "CVE-2026-41851"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-expression",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ],
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-expression",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-wxpp-56q6-5pcg"
+    },
+    {
+      "id": "GHSA-x23c-287f-qqv5",
+      "aliases": [
+        "CVE-2026-41842"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "version": "6.1.14",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.1.14",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "version": "6.2.1",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-x23c-287f-qqv5"
+    },
+    {
+      "id": "GHSA-x2r2-rvhq-2mqv",
+      "aliases": [
+        "CVE-2026-41706"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-web",
+          "version": "6.3.4",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-x2r2-rvhq-2mqv"
+    },
+    {
+      "id": "GHSA-x2wq-9x2f-fhj7",
+      "aliases": [
+        "CVE-2026-22751"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.springframework.security:spring-security-core",
+          "version": "6.4.2",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-x2wq-9x2f-fhj7"
+    },
+    {
+      "id": "GHSA-x4gw-5cx5-pgmh",
+      "aliases": [
+        "CVE-2026-45416"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-handler",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-x4gw-5cx5-pgmh"
+    },
+    {
+      "id": "GHSA-x4m4-345f-5h5g",
+      "aliases": [
+        "BIT-tomcat-2026-34487",
+        "CVE-2026-34487"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.31",
+          "modules": {
+            "auth-service": [
+              "compile"
+            ],
+            "discovery-server": [
+              "compile"
+            ],
+            "notification-service": [
+              "compile"
+            ],
+            "order-service": [
+              "compile"
+            ],
+            "payment-service": [
+              "compile"
+            ],
+            "product-service": [
+              "compile"
+            ],
+            "recommendation-service": [
+              "compile"
+            ],
+            "service-common": [
+              "compile"
+            ]
+          }
+        },
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "version": "10.1.34",
+          "modules": {
+            "backend": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-x4m4-345f-5h5g"
+    },
+    {
+      "id": "GHSA-xmv7-r254-6q78",
+      "aliases": [
+        "CVE-2026-45673"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-resolver-dns",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-xmv7-r254-6q78"
+    },
+    {
+      "id": "GHSA-xq3w-v528-46rv",
+      "aliases": [
+        "CVE-2024-47535"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-common",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-xq3w-v528-46rv"
+    },
+    {
+      "id": "GHSA-xxph-c9ww-hj94",
+      "aliases": [
+        "CVE-2026-102554"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "com.google.guava:guava",
+          "version": "33.0.0-jre",
+          "modules": {
+            "api-gateway": [
+              "runtime"
+            ],
+            "auth-service": [
+              "runtime"
+            ],
+            "discovery-server": [
+              "runtime"
+            ],
+            "notification-service": [
+              "runtime"
+            ],
+            "order-service": [
+              "runtime"
+            ],
+            "payment-service": [
+              "runtime"
+            ],
+            "product-service": [
+              "runtime"
+            ],
+            "recommendation-service": [
+              "runtime"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-xxph-c9ww-hj94"
+    },
+    {
+      "id": "GHSA-xxqh-mfjm-7mv9",
+      "aliases": [
+        "CVE-2026-42581"
+      ],
+      "status": "no-longer-matches-resolved-graph",
+      "beforePackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "version": "4.1.114.Final",
+          "modules": {
+            "api-gateway": [
+              "compile"
+            ]
+          }
+        }
+      ],
+      "afterPackages": [],
+      "url": "https://osv.dev/vulnerability/GHSA-xxqh-mfjm-7mv9"
+    }
+  ]
+}

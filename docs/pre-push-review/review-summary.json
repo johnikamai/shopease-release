@@ -1,0 +1,68 @@
+{
+  "reviewDate": "2026-11-01",
+  "safeToPush": false,
+  "localHead": "88159682bb7b11a3312c423fea5d6b590f1679bf",
+  "remoteFeatureHead": "d8f98e2ddf6afa9309e8802a25dd71d9b945b9a7",
+  "publicRepository": true,
+  "unpublishedCommits": 5,
+  "currentSecretFindings": 0,
+  "historicalJwtFindings": 2,
+  "verifiedHistoricalSigningKeyExposure": true,
+  "confirmedCurrentLocalDatabaseCredentialExposure": true,
+  "localConfiguredJwtKeyMatchesExposedKey": false,
+  "liveHostedKeysVerified": false,
+  "reviewedLegacyCopies": 1185,
+  "sourceLicenseVerifiedFiles": 82,
+  "historicalLicenseClaimOnlyFiles": 553,
+  "noSourceLicenseRecordFiles": 550,
+  "fullyClearedStoredLegacyCopies": 0,
+  "privacyFlaggedFiles": 173,
+  "possibleChildFlags": 32,
+  "archiveFilesPreserved": 1938,
+  "archiveBytesAlreadyPublic": 1909,
+  "archiveBytesNotReachableFromHead": 29,
+  "newArchivedImageExposureViaNormalPush": 0,
+  "additionalLegacyImageVariants": 58,
+  "originalImagesUntrackedOrDeleted": 0,
+  "historyRewriteExecuted": false,
+  "credentialRotationExecuted": false,
+  "pushExecuted": false,
+  "safeCorrectionScope": [
+    "future-only legacy image import ignore rules",
+    "publication-blocking documentation notices",
+    "exact review manifests"
+  ],
+  "proposalValidation": [
+    {
+      "check": "npm-ci",
+      "exitCode": 0
+    },
+    {
+      "check": "frontend-tests",
+      "exitCode": 0
+    },
+    {
+      "check": "frontend-lint",
+      "exitCode": 0
+    },
+    {
+      "check": "frontend-build",
+      "exitCode": 0
+    },
+    {
+      "check": "api-gateway-java21-build",
+      "exitCode": 0
+    },
+    {
+      "check": "backend-java21-build",
+      "exitCode": 0
+    }
+  ],
+  "approvalRequired": [
+    "controlled rotation of the exposed active local database credential and configuration updates",
+    "inventory hosted signing/database keys and rotate any exposed matches",
+    "accept legacy embedded-image support retirement before untracking exact image manifest",
+    "choose incremental/current-tree cleanup versus separately approved history purge or new clean publication repository",
+    "separate approval before committing this review or pushing anything"
+  ]
+}
